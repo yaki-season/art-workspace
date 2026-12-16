@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>야키 시즌 · 조립대의 재료통</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#f4e5cc;background:#191410;font:15px/1.5 system-ui,sans-serif;word-break:keep-all}
+main{width:min(1320px,94%);margin:auto;padding:24px 0 40px}
+header,nav,.group{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+header,nav{justify-content:space-between}
+h1,h2,p{margin:0}h1,h2{font:700 27px/1.5 "AppleMyungjo",serif}
+h2{margin-top:30px;font-size:23px}
+small{letter-spacing:.1em;color:#d29764}
+p{font-size:14px;color:#cbbaa3}
+button,a,select{font:inherit;color:inherit;text-decoration:none;cursor:pointer}
+button,select,header a{border:1px solid #795133;border-radius:5px;padding:7px 13px;background:#30221a}
+button[aria-pressed="true"],button:hover,header a:hover,select:hover{background:#ffda95;color:#2a180d;border-color:#ffda95}
+nav{padding:15px 0 12px}
+#scene{display:block;width:100%;aspect-ratio:16/9;border-radius:5px;background:#100c09}
+#trays{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:16px 9px;margin:22px 0}
+#trays a{display:grid;text-align:center;gap:8px;justify-items:center;font-size:14px;color:#efd5b2}
+#trays a.wide{grid-column:span 2}
+#trays img{width:100%;height:182px;object-fit:contain;image-rendering:pixelated;filter:drop-shadow(0 4px 4px #080504)}
+#trays a:hover img{filter:brightness(1.12)}
+@media(max-width:640px){body{font-size:14px}h1{font-size:23px}header a,button,select{padding:7px 9px}#trays{grid-template-columns:repeat(3,1fr)}#trays img{height:142px}#trays a{font-size:12px}}
+</style>
+<main>
+<header>
+<div><small>야키 시즌　/　조립대</small><h1>고기와 채소 재료통</h1></div>
+<a id="play" href="http://127.0.0.1:8911/charcoal.html">특선 체험 열기 ↗</a>
+</header>
+<nav aria-label="게임 화면 비교">
+<div class="group"><button id="prev" aria-label="이전 꼬치">‹</button><select id="dishes" aria-label="메뉴"></select><button id="next" aria-label="다음 꼬치">›</button></div>
+<div class="group"><button id="old" aria-pressed="false">이전 화면</button><button id="now" aria-pressed="true">새 재료통</button></div>
+</nav>
+<a id="full" target="_blank" rel="noopener"><img id="scene" alt=""></a>
+<h2>재료통 그림 22장</h2>
+<p>그림을 누르면 투명 배경의 원본 크기로 열립니다. 통날개는 꽂는 방향에 따라 두 가지가 있습니다.</p>
+<div id="trays"></div>
+<p>개발용 화면 · 체험은 로컬 게임 서버가 실행 중일 때 열립니다.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id)
+const dishes={
+  negima:'네기마',momo:'모모',kawa:'토리카와',shishito:'시시토 닭다리살',yagen:'야겐 난코츠',
+  sunagimo:'스나기모',reba_negi:'레바 네기',sasami_wasabi:'사사미 와사비',hatsu:'하츠 시치미',
+  tsukune:'연골 츠쿠네',tebasaki_garlic:'마늘 데바사키',seseri:'세세리',bonjiri:'본지리',
+  mune_mentai:'명란 시소 가슴살말이',tori_yasai:'닭과 채소 폰즈구이'
+}
+const list=$('dishes')
+for(const [id,label] of Object.entries(dishes)) list.add(new Option(label,id))
+const query=new URLSearchParams(location.search)
+list.value=Object.hasOwn(dishes,query.get('dish')) ? query.get('dish') : 'tori_yasai'
+function show(old){
+  $('old').setAttribute('aria-pressed',String(old))
+  $('now').setAttribute('aria-pressed',String(!old))
+  const id=list.value
+  const ext=list.selectedIndex<3?'.png':'.jpg'
+  $('scene').src='screens/'+id+(old?'-before':'-after')+ext
+  $('scene').alt=dishes[id]+(old?' 교체 전':' 교체 후')+' 조립대'
+  $('full').href=$('scene').src
+  $('play').href='http://127.0.0.1:8911/charcoal.html?dish='+(list.selectedIndex<3?'shishito':id)
+  if(location.protocol!=='file:') history.replaceState(null,'','?dish='+id)
+}
+$('old').onclick=()=>show(true)
+$('now').onclick=()=>show(false)
+list.onchange=()=>show(false)
+for(const [key,step] of [['next',1],['prev',-1]]) $(key).onclick=()=>{
+  list.selectedIndex=(list.selectedIndex+list.length+step)%list.length
+  show(false)
+}
+show(false)
+const trays={
+  sticks:'대나무 꼬치',skin:'닭껍질',chicken:'닭다리살',leek:'대파',pepper:'시시토',cartilage:'가슴 연골',
+  breast:'가슴살',liver:'닭간',wing:'통날개 · 두꺼운 쪽',wingReverse:'통날개 · 끝',
+  'onion-slim':'작은 양파','eggplant-slim':'가지','chicken-slim':'닭다리살 · 좁은 통','okra-slim':'오크라','tomato-slim':'방울토마토',
+  heart:'닭염통',gizzard:'닭근위',tender:'안심',mince:'완자 반죽',neck:'목살',tail:'꼬리살',shiso:'시소말이'
+}
+for(const [id,label] of Object.entries(trays)){
+  const link=document.createElement('a'),img=new Image()
+  link.href=img.src='sprites/bin-'+id+'-r1-b1.png'
+  link.target='_blank'
+  link.rel='noopener'
+  img.alt=''
+  img.loading='lazy'
+  if(['heart','gizzard','tender','mince','neck','tail','shiso'].includes(id))link.className='wide'
+  link.append(img,label)
+  $('trays').append(link)
+}
+</script>
+</html>

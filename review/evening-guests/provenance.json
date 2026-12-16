@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-15",
+  "purpose": "아키와 아버지의 단골 18명과 단골이 아닌 손님 6종의 실제 소비 화면 검수",
+  "status": "검수 중",
+  "tool": "image_gen",
+  "transparent_background": true,
+  "layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024
+  },
+  "basePrompt": "A polished character sprite atlas texture for an ORIGINAL Japanese yakitori shop videogame. **Exactly SIX separated individual game sprites in a regular 3 columns x 2 rows grid on one landscape PNG 1536x1024, transparent alpha background.** The 6 square cells are 512x512 each, NO drawn lines. Each sprite is a distinct Japanese adult, a SEATED CUSTOMER facing directly towards the player, from top of hair/hat down to waist. Show COMPLETE head, shoulders, elbows close to the sides, forearms resting naturally in front of their waist ready to sit behind an invisible wooden counter. Thoughtful different facial expressions. Broadly frontal, eyes at audience. The cut at the waist is flat. Absolutely no chairs, no tables, food, scenery, background shadows, backdrop, captions, labels, frames or text. IMPORTANT for engine cropping: each separate bust fits entirely INSIDE its own square cell with 8% empty padding around it, silhouettes never touch; center each bust at x=1/6, 1/2, 5/6 and y=1/4 and 3/4 of the page. Identical scale between rows. \nArt direction: lush handcrafted Japanese 1990s console ADVENTURE GAME pixel art with detailed expressive manga faces and clothes. Visible crisp pixel clusters, dark plum-brown stepped outline, warm amber lantern light on skin from front upper left, rich deep shadows and saturated autumn local colors. Charming slightly exaggerated varied silhouettes and head sizes, about 2.4 heads tall per bust. No chibi, realistic adults, lived-in wrinkles, no smooth digital gradients, no shiny vector cartoon. Tiny details convey personality. Standalone usable sprite atlas. Characters in strict reading order:\n",
+  "sheets": [
+    {
+      "file": "regulars-a.png",
+      "source": "exec-60ef3ff6-3048-4a83-acf3-cdaf16a94e10.png",
+      "prompt": "TOP LEFT 68-year-old retired male night bus driver, lean, gray short hair, aged round silver glasses, knowing smile, worn navy bus peaked cap with amber enamel wing pin, olive cardigan, cream shirt and cinnamon scarf, cradles a tiny old brass pocket watch. TOP MIDDLE 31-year-old game programmer man, skinny with unruly black bedhead, dark under-eye circles and shy half smile, cobalt hoodie with little pixel moon pin under faded denim vest, fiddles with tiny purple handheld console. TOP RIGHT 34-year-old female lead software developer with an adult composed face, black hair in an exceptionally high tight bun held by a red pencil, narrow red cat-eye glasses, ivory blouse and wine blazer with rolled sleeves, arms folded, a wry raised eyebrow.\nBOTTOM LEFT 47-year-old cheerful florist lady with full rosy cheeks and large chestnut fluffy curls tied up by a sunflower-yellow patterned kerchief, one orange daisy by ear, moss-green apron with little stems over a coral blouse. BOTTOM MIDDLE 26-year-old athletic tanned young male delivery courier, spiky cropped bleached hair and dark roots, huge toothy grin, bright tangerine work bomber jacket, diagonal utility strap. BOTTOM RIGHT heavyset 55-year-old gruff hardware-shop owner, square face, short salt-and-pepper crew cut and blocky eyebrows, bristly trimmed chin beard, pencil behind ear, wide forearms folded in rolled-up plaid flannel and thick brown work apron with shiny bolt pins.",
+      "cells": [
+        "tsukioka",
+        "ren",
+        "mio",
+        "sae",
+        "hayato",
+        "genji"
+      ]
+    },
+    {
+      "file": "regulars-b.png",
+      "source": "exec-2f90ab73-5aa1-4394-92f1-7dd67e389784.png",
+      "prompt": "TOP LEFT 29-year-old woman tailor's apprentice, straight copper bob and asymmetrical fringe, two gold bobby pins, teal puff sleeve blouse and burgundy waistcoat, bright yellow flexible tape measure around her neck, concentrating on the cuff of her sleeve. TOP MIDDLE 49-year-old female radio repair technician with long black hair streaked with bold silver swept to one side, flip up magnifying lens on round spectacles, deep purple engineer smock with red pocket screwdriver, amused skeptic. TOP RIGHT 25-year-old skinny male cycle mechanic, dark undercut, cheerful crooked smirk, rolled orange knitted beanie with little sprocket pin, turquoise mechanic overalls, striped short sleeves, greasy knuckles.\nBOTTOM LEFT 37-year-old reserved gentle bookstore owner man, long dark chestnut hair in messy low tie, wire glasses, a little stubble, mustard cardigan and maroon bowtie, clasping a pocket-sized old green book low down. BOTTOM MIDDLE broad 53-year-old genial bathhouse owner man, round shiny bald dome, glorious curled black handlebar mustache, white folded towel around his shoulders, blue cotton yukata with white wave pattern, tiny brass locker keys. BOTTOM RIGHT 51-year-old dramatic single screen cinema ticket taker woman, glamorous silver waved 1940s bob, dark cherry cloche hat with tiny cream feather, beauty mark, crimson lipstick, elegant plum velvet suit with gold piping and a cream silk bow. She smiles conspiratorially.",
+      "cells": [
+        "akane",
+        "naoko",
+        "shun",
+        "daichi",
+        "toru",
+        "chiyo"
+      ]
+    },
+    {
+      "file": "regulars-c.png",
+      "source": "exec-851a0843-0480-491e-8329-5bd335307ed0.png",
+      "prompt": "TOP LEFT sharp-eyed 46-year-old woman neighborhood paper editor. angular face, short asymmetrical black pixie haircut streaked dark red, green rectangular glasses, smart ochre-yellow blazer black turtleneck, clutching a rolled up folded newspaper low against chest, raised inquisitive eyebrow. TOP MIDDLE boisterous sturdy 57-year-old taiko drum craftsman, high frizzy gray mane, thick white rope headband, wide laughing mouth, deep indigo festival happi with red lapels and gold circular crest, red wrist wraps; drumming his fingers. TOP RIGHT 27-year-old male postman with freckles, narrow build, neat black fringe, green postal cap and matching emerald short sleeve shirt, scarlet mailbag strap with a tiny sealed envelope pin, soft sincere grin.\nBOTTOM LEFT lively 28-year-old female radio drama sound artist, wild fluffy short purple curls, enormous round orange recording headphones over ears, chartreuse rain shell, one hand on one earcup, listening keenly. BOTTOM MIDDLE 33-year-old thin male cartographer, long nose, worried round dark spectacles with forehead crease, sand colored hiking bucket hat with a compass badge, sage and brown explorer vest, a small folded road map sticking out. BOTTOM RIGHT dreamy 32-year-old female aquarium keeper, sleek navy long side braid, little yellow starfish barrette in bangs, bright deep ocean-blue zipped staff jacket over striped shirt with a tiny embroidered whale silhouette. Calm curious head tilted.",
+      "cells": [
+        "fumi",
+        "katsu",
+        "kei",
+        "rin",
+        "sota",
+        "nagi"
+      ]
+    },
+    {
+      "file": "extras.png",
+      "source": "exec-971d9d1e-8cd5-44e7-b2a5-6935ddc26fbe.png",
+      "prompt": "TOP LEFT jolly plump middle-aged woman ramen chef on her night off, short frizzy rusty curls, red polka dot headscarf, sky blue cotton blouse and mustard apron, broad laugh. TOP MIDDLE tall Black Japanese man 38, jazz bassist on his day off, short tightly coiled dark hair under a brown pork pie hat, goatee, thin gold spectacles, relaxed purple paisley shirt and charcoal waistcoat. TOP RIGHT skinny young adult woman college calligraphy student with long black twin braids, navy baker boy hat, round dark glasses, shy smile, oversize cream sweater with small ink stain on wrist.\nBOTTOM LEFT energetic Japanese man 45, deeply tanned fisherman with stubble and wide jaw, sideburns, red knit watch cap, navy stripes and bright yellow waterproof jacket, confident smile. BOTTOM MIDDLE fashionable 62-year-old short haired older woman, silver pixie cut, huge circular jade earrings, sharp green silk jacket over high neck black with geometric necklace, politely amused. BOTTOM RIGHT lean male 30, rockabilly barber, dramatic high black pompadour, gold hoop earring, expressive eyes, smirk, black leather vest over bright salmon pink shirt, tiny checkerboard necktie.",
+      "cells": [
+        "extra1",
+        "extra2",
+        "extra3",
+        "extra4",
+        "extra5",
+        "extra6"
+      ]
+    }
+  ]
+}

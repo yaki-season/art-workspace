@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#201a17">
+<title>저녁의 얼굴들 · 야키 시즌 인물 도감</title>
+<style>
+:root {
+  color-scheme: dark;
+  --paper:#f8e8c7; --gold:#f4ca80; --faint:#c5ad93; --ink:#34261d; --red:#933f2b;
+  --serif:"Iowan Old Style","AppleMyungjo","Batang","Noto Serif CJK KR",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
+}
+* { box-sizing:border-box }
+[hidden] { display:none!important }
+html { min-width:300px }
+body {
+  margin:0; background:
+    repeating-linear-gradient(90deg,#ffcc8610 0,transparent 1px 13.5vw,#0002 13.5vw calc(13.5vw + 3px)),
+    radial-gradient(ellipse at 24% 5%,#5232258f,transparent 68%),#1c1917;
+  background-attachment:fixed; color:var(--paper); font:16px/1.5 var(--sans); word-break:keep-all;
+}
+h1,h2,p,figure,blockquote { margin:0 }
+button,input { font:inherit; color:inherit }
+button { border:0; padding:0; cursor:pointer; background:none; touch-action:manipulation }
+button,input { -webkit-tap-highlight-color:transparent }
+button:focus-visible,input:focus-visible { outline:3px solid #ffce75; outline-offset:3px }
+.paper button:focus-visible { outline-color:#843519 }
+button:disabled { opacity:.4; cursor:default }
+svg { display:block; width:1.25em; height:1.25em; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round }
+.frame { width:min(1380px,94%); margin:auto }
+.mast { min-height:112px; display:flex; align-items:center; gap:20px; padding:20px 0 18px; border-bottom:1px solid #b995634d }
+.lamp { width:48px; height:77px; flex:none; filter:drop-shadow(0 0 15px #f588282f) }
+.brand { display:flex; flex-direction:column; gap:2px }
+.kicker { color:var(--gold); font-size:11px; font-weight:700; letter-spacing:.23em }
+.kicker i { display:inline-block; width:21px; height:1px; margin:0 10px; background:#e8b96e8c; vertical-align:middle }
+h1 { font:700 clamp(30px,3.2vw,48px)/1.22 var(--serif); letter-spacing:-.06em }
+.mast .intro { align-self:flex-end; margin:0 auto 6px 0; color:var(--faint); font-size:14px }
+.search { position:relative; display:flex; align-items:center; min-width:0; margin-left:auto; color:var(--faint) }
+.search svg { position:absolute; left:15px; pointer-events:none }
+.search input { width:clamp(215px,21vw,300px); min-width:0; height:43px; padding:0 12px 0 44px; border:1px solid #71594a; background:#100e0b5e; border-radius:5px; color:#fff1d4; font-size:15px }
+.search input::placeholder { color:var(--faint) }
+main { display:grid; grid-template-columns:minmax(0,1fr) clamp(370px,34vw,465px); align-items:start; gap:clamp(24px,3vw,52px); margin-top:24px }
+.roster { min-width:0 }
+.filters { display:flex; flex-wrap:wrap; gap:9px; margin-bottom:19px; align-items:center }
+.filters button { display:flex; align-items:center; justify-content:center; gap:9px; padding:0 15px; min-height:42px; font-weight:600; font-size:15px; color:#deccb2; border:1px solid #93735475; border-radius:4px; background:#31251fa6 }
+.filters small { font-size:13px; font-variant-numeric:tabular-nums; opacity:.82; font-weight:500 }
+.filters button[aria-pressed=true] { background:#f1ce94; border-color:#ffdda5; color:#352215 }
+.filters button:hover { border-color:var(--gold) }
+.grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px 14px }
+.tile { position:relative; display:grid; grid-template-rows:auto 1fr; min-width:0; border:1px solid #99816861; border-radius:6px; text-align:left; background:#2c2420; box-shadow:0 3px 8px #0d080520; overflow:hidden; transition:border-color .18s }
+.tile:hover { border-color:#ebc787 }
+.tile[aria-current=true] { border-color:var(--gold); box-shadow:0 0 0 2px var(--gold),0 4px 22px #07040070 }
+.tile[aria-current=true] .caption { background:#f4d39a; color:#322214 }
+.tile[aria-current=true] .caption small { color:#65432b }
+.tile[aria-current=true] .caption i { color:#65432b }
+.tile:focus-visible { outline-offset:5px }
+.art { display:block; position:relative; aspect-ratio:1; width:100%; flex:none; background-size:300% 200%; background-repeat:no-repeat; background-position:var(--x) var(--y); background-image:var(--sheet) }
+.thumb { position:relative; display:flex; align-items:flex-end; justify-content:center; overflow:hidden; padding:3% 3% 0;
+  background:radial-gradient(ellipse at 50% 105%,var(--glow),transparent 90%),var(--tone) }
+.thumb::before { content:""; position:absolute; width:82%; aspect-ratio:1; top:14%; left:9%; border-radius:50%; box-shadow:0 0 0 1px #ffd28221; background:linear-gradient(#ffcf7730,transparent) }
+.thumb .art { transition:transform .25s; transform-origin:center bottom }
+.tile:hover .art { transform:scale(1.04) }
+.no { position:absolute; top:6px; left:9px; color:#ffedcdba; font:italic 13px Georgia,serif; text-shadow:0 1px 2px #231007 }
+.caption { display:flex; flex-direction:column; justify-content:center; padding:10px 11px 11px; border-top:1px solid #ffe3bf22; gap:2px; line-height:1.35 }
+.caption b { font-size:clamp(15px,1.26vw,19px); letter-spacing:-.035em; overflow-wrap:anywhere }
+.caption small { display:flex; align-items:center; gap:6px; color:var(--faint); font-size:12px }
+.caption i { width:6px; height:6px; transform:rotate(45deg); display:inline-block; background:currentColor; color:var(--dot) }
+#empty { padding:90px 8px; text-align:center; color:#e0cdb3; border:1px dashed #826348 }
+#empty button { display:block; margin:14px auto 0; min-height:44px; padding-inline:18px; border-radius:4px; color:var(--ink); background:var(--gold) }
+aside { position:sticky; top:16px; min-width:0 }
+.paper {
+  position:relative; width:100%; color:var(--ink);
+  background:
+    repeating-linear-gradient(0deg,transparent 0 5px,#a4743910 5px 6px),
+    radial-gradient(ellipse at 18% 56%,#fffae3,transparent 80%),#f2dfbb;
+  border:1px solid #efd195; border-radius:4px;
+  box-shadow:inset 0 0 0 5px #f5e4c5,inset 0 0 0 6px #b6885159,0 3px #ad8a5c,0 5px #694d34,0 15px 36px #0004;
+}
+.paperHead,.paperFoot { display:flex; align-items:center; justify-content:space-between; gap:10px }
+.paperHead { margin:0 6.8%; padding-top:21px; color:#78442e; font-size:13px; font-weight:650 }
+.paperHead span { display:flex; gap:9px; align-items:center }
+.paperHead span::before { content:""; display:block; width:9px; height:9px; background:#97462b; transform:rotate(45deg) }
+.paperHead em { font:italic 18px Georgia,serif; color:#7a593f }
+.hero { position:relative; display:flex; width:calc(100% - 14%); margin:0 7%; justify-content:center; border-bottom:1px solid #aa784d9c; align-items:flex-end; padding-top:3px; overflow:hidden }
+.hero::before { content:""; position:absolute; width:min(88%,32vh); aspect-ratio:1; top:13%; border-radius:50%; background:linear-gradient(155deg,#c26a45,#ad4936) }
+.hero::after { content:""; position:absolute; background:repeating-linear-gradient(0deg,transparent 0 2px,#fff4de15 2px 3px); left:0; top:0; width:100%; height:100%; pointer-events:none }
+.hero .art { width:min(94%,clamp(215px,31vh,331px)); transition:transform .25s; transform-origin:bottom }
+.hero:hover .art { transform:scale(1.03) }
+.zoomIcon { position:absolute; right:2px; bottom:9px; display:grid; place-items:center; width:38px; height:38px; border-radius:50%; color:#643b22; background:#fff2d9cf; box-shadow:inset 0 0 0 1px #ad855a80 }
+.bio { padding:16px 7% 0 }
+.name { display:flex; align-items:baseline; justify-content:space-between; gap:10px }
+h2 { font:700 clamp(25px,2vw,32px)/1.25 var(--serif); letter-spacing:-.055em }
+#meta { font-size:13px; color:#684834; white-space:nowrap }
+#job { color:#85513c; font-size:15px; margin-top:3px; font-weight:600 }
+#story { margin:12px 0 11px; font-size:clamp(15px,1.15vw,17px); line-height:1.63 }
+blockquote { font:600 clamp(16px,1.3vw,19px)/1.62 var(--serif); color:#8a3521; letter-spacing:-.03em; padding:2px 0 2px 13px; border-left:3px solid #b36843 }
+.taste { display:flex; gap:9px; align-items:baseline; margin:14px 0 0; font-size:14px; line-height:1.55 }
+.taste b { flex:none; font-size:12px; color:#753319; border:1px solid #bd9171; padding:2px 6px; line-height:1.35; border-radius:3px }
+.paperFoot { margin:16px 7% 14px; border-top:1px solid #b98a586a; padding-top:6px; color:#6b4730 }
+.move { font-size:14px; display:inline-flex; align-items:center; min-height:42px; gap:4px; font-weight:600; border-radius:3px }
+.move:hover { color:#ab321e }
+.position { font:italic 16px Georgia,serif; letter-spacing:.07em; color:#815638; white-space:nowrap }
+.close { display:grid; place-items:center; width:44px; height:44px; border-radius:50%; border:1px solid #bd9a69; background:#281d15; color:#fff0d9 }
+#detailModal,#viewer { border:0; padding:0; margin:auto; background:transparent; color:var(--paper) }
+dialog::backdrop { background:#0c0806dc; backdrop-filter:blur(6px) }
+body:has(dialog[open]) { overflow:hidden }
+#detailModal { width:min(92vw,455px); max-width:96vw; max-height:95dvh; padding:7px; overflow-y:auto }
+#detailClose { position:absolute; top:12px; right:12px; width:40px; height:40px; z-index:2 }
+#detailModal .paperHead { padding-right:35px }
+#viewer { width:min(94vw,620px); max-width:98vw; max-height:96dvh; padding:17px; background:#211a16; border:1px solid #9b734e; border-radius:6px; overflow-y:auto }
+.viewerHead,.viewerFoot { display:flex; align-items:center; justify-content:space-between; gap:10px }
+#large { width:min(100%,512px,65dvh); margin:15px auto; background:#292421; border-radius:2px }
+#large.check { background:repeating-conic-gradient(#c7c3be 0 25%,#eeeeec 0 50%) 0/24px 24px }
+#large.light { background:#f7e7bf }
+#viewer .art { image-rendering:pixelated }
+#viewer h2 { font-size:21px; margin:0 }
+#source { display:block; margin-top:3px; color:var(--faint); font-size:12px }
+#viewer .close { flex:none }
+#colors { display:flex; gap:4px }
+#colors button { min-height:40px; padding:0 10px; color:#eddcc4; font-size:13px; border:1px solid #6d523e; border-radius:4px }
+#colors button[aria-pressed=true] { background:var(--gold); color:var(--ink); border-color:var(--gold) }
+.viewerFoot .move { display:grid; place-items:center; width:40px; height:40px; background:#483327; border-radius:50%; color:var(--paper) }
+footer { color:#c2a98c; margin:42px 0 0; padding:17px 0 27px; border-top:1px solid #c694594a; display:flex; justify-content:space-between; align-items:center; gap:12px; font-size:13px }
+footer a { padding:8px 0; color:var(--gold); text-decoration-thickness:1px; text-underline-offset:3px; flex:none }
+@media (max-height:850px) and (min-width:901px) {
+  main { margin-top:17px }
+  .mast { min-height:86px; padding:12px 0 }
+  .lamp { height:59px; width:39px }
+  .paperHead { padding-top:16px }
+  .hero .art { width:min(82%,27vh) }
+  .hero::before { width:min(82%,28vh) }
+  .bio { padding-top:11px }
+  #story { margin:8px 0; line-height:1.5 }
+  .taste { margin-top:10px }
+  .paperFoot { margin-block:11px; padding-top:4px }
+}
+@media(max-width:1180px) {
+  .grid { grid-template-columns:repeat(3,minmax(0,1fr)) }
+  .mast .intro { display:none }
+  .filters { gap:6px }
+  .filters button { font-size:14px; padding:0 10px; gap:5px }
+}
+@media(max-width:900px) {
+  main { grid-template-columns:minmax(0,1fr); margin-top:18px }
+  aside { display:none }
+  .grid { grid-template-columns:repeat(4,minmax(0,1fr)) }
+  .tile[aria-current=true] { border-color:#99816861; box-shadow:none }
+  .tile[aria-current=true] .caption { background:#2c2420; color:var(--paper) }
+  .tile[aria-current=true] .caption small { color:var(--faint) }
+  .tile[aria-current=true] .caption i { color:var(--dot) }
+  .frame { width:92% }
+  .mast { min-height:90px; padding:15px 0; gap:15px }
+  .lamp { height:63px; width:37px }
+  .filters { justify-content:center; margin-bottom:15px }
+  .filters button { flex:auto }
+}
+@media(max-width:650px) {
+  .grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px 10px }
+  .mast { display:grid; grid-template-columns:auto 1fr; gap:12px }
+  .lamp { width:35px; height:57px }
+  .search { grid-column:1/-1; width:100% }
+  .search input { width:100%; font-size:16px }
+  .caption { padding:9px }
+  .caption b { font-size:15px }
+  .caption small { font-size:11px }
+  .filters button { padding:0 7px; font-size:13px; gap:4px }
+  .filters small { font-size:12px }
+  .filters { gap:5px }
+  .hero .art { width:min(85%,29dvh) }
+  .paperHead { padding-top:14px }
+  .paperFoot { margin-block:10px }
+  .bio { padding-top:12px }
+  .viewerFoot { gap:4px }
+}
+@media(max-width:510px) {
+  .grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px 12px }
+  .filters { display:grid; grid-template-columns:1fr 1fr }
+  .filters button { min-height:39px; font-size:14px; gap:8px }
+  .caption b { font-size:16px }
+  #colors button { padding:0 8px }
+}
+@media(max-width:360px) {
+  .filters button { font-size:13px; gap:5px }
+  .caption b { font-size:14px }
+  #detailModal { width:96vw }
+  #viewer { padding:10px }
+  #colors button { padding:0 5px }
+  .bio { padding-inline:6% }
+  h2 { font-size:23px }
+}
+@media(prefers-reduced-motion:reduce) { * { transition:none!important } }
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true">
+  <symbol id="prev" viewBox="0 0 24 24"><path d="m13 5-7 7 7 7M6 12h15"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="m11 5 7 7-7 7M18 12H3"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+</svg>
+<div class="frame" id="top">
+<header class="mast">
+  <svg class="lamp" viewBox="0 0 48 80" aria-hidden="true">
+    <defs><radialGradient id="fire"><stop stop-color="#ffd77a"/><stop offset=".72" stop-color="#f49456"/><stop offset="1" stop-color="#b94229"/></radialGradient></defs>
+    <g stroke="#d5a467"><path d="M24 2v9M17 67h14M20 70v5m4-5v7m4-7v5"/>
+      <rect x="13" y="8" width="22" height="7" fill="#482d1d" rx="2"/>
+      <rect x="13" y="60" width="22" height="6" fill="#482d1d" rx="2"/>
+      <rect x="5" y="13" width="38" height="48" rx="17" fill="url(#fire)"/>
+    </g>
+    <g stroke="#823625" opacity=".64" stroke-width="1.3"><path d="M11 18h26M8 23h32M6 28h36M6 46h36M8 51h32M11 56h26"/></g>
+    <g transform="rotate(-29 24 36)" stroke="#632719" stroke-width="2"><path d="M24 23v28"/><rect x="18" y="26" width="12" height="7" rx="1" fill="#632719"/><rect x="18" y="37" width="12" height="7" rx="1" fill="#632719"/></g>
+  </svg>
+  <div class="brand"><div class="kicker">YAKI SEASON<i></i>인물 도감</div><h1>저녁의 얼굴들</h1></div>
+  <p class="intro">아버지의 단골부터 아키의 새 손님까지</p>
+  <label class="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 5.5 5.5"/></svg>
+    <input id="find" type="search" aria-label="이름, 직업, 취향 검색" placeholder="이름, 직업, 취향 검색" autocomplete="off" spellcheck="false">
+  </label>
+</header>
+<main>
+  <section class="roster" aria-label="손님 목록">
+    <nav id="filters" class="filters" aria-label="인연별 분류">
+      <button data-group="all" aria-pressed="true">전체 <small></small></button>
+      <button data-group="father" aria-pressed="false">아버지 때부터 <small></small></button>
+      <button data-group="aki" aria-pressed="false">아키와 만난 손님 <small></small></button>
+      <button data-group="extra" aria-pressed="false">엑스트라 <small></small></button>
+    </nav>
+    <div id="grid" class="grid"></div>
+    <div id="empty" hidden>해당하는 손님이 없습니다.<button id="reset">전체 명단 보기</button></div>
+  </section>
+  <aside id="desk" aria-label="선택한 손님">
+    <article class="paper" id="profile" aria-live="polite">
+      <div class="paperHead"><span id="origin"></span><em id="serial"></em></div>
+      <button type="button" class="hero" id="zoom" aria-label="인물 원화 확대">
+        <span class="art"></span>
+        <span class="zoomIcon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 5.5 5.5M10 7v6M7 10h6"/></svg></span>
+      </button>
+      <div class="bio">
+        <div class="name"><h2 id="name"></h2><span id="meta"></span></div>
+        <div id="job"></div>
+        <p id="story"></p>
+        <blockquote id="line" aria-label="대표 대사"></blockquote>
+        <div class="taste"><b>취향</b><span id="taste"></span></div>
+      </div>
+      <nav class="paperFoot" aria-label="인물 넘기기">
+        <button class="move" data-step="-1" aria-label="이전 손님"><svg aria-hidden="true"><use href="#prev"/></svg>이전</button>
+        <span class="position"></span>
+        <button class="move" data-step="1" aria-label="다음 손님">다음<svg aria-hidden="true"><use href="#next"/></svg></button>
+      </nav>
+    </article>
+  </aside>
+</main>
+<footer><span>캐릭터 원화 검수용 · 단골 18명과 엑스트라 6종</span><a href="#top">맨 위로 ↑</a></footer>
+</div>
+<dialog id="detailModal" aria-labelledby="name">
+  <button id="detailClose" class="close" aria-label="인물 정보 닫기"><svg aria-hidden="true"><use href="#x"/></svg></button>
+</dialog>
+<dialog id="viewer" aria-labelledby="largeName">
+  <header class="viewerHead">
+    <div><h2 id="largeName"></h2><span id="source"></span></div>
+    <button id="viewerClose" class="close" aria-label="원화 확대 닫기"><svg aria-hidden="true"><use href="#x"/></svg></button>
+  </header>
+  <figure id="large" class="check"><div class="art" role="img"></div></figure>
+  <nav class="viewerFoot" aria-label="원화 검수">
+    <button class="move" data-step="-1" aria-label="이전 원화"><svg aria-hidden="true"><use href="#prev"/></svg></button>
+    <div id="colors" role="group" aria-label="배경 선택">
+      <button data-bg="dark" aria-pressed="false">밤색</button>
+      <button data-bg="check" aria-pressed="true">투명 확인</button>
+      <button data-bg="light" aria-pressed="false">종이색</button>
+    </div>
+    <button class="move" data-step="1" aria-label="다음 원화"><svg aria-hidden="true"><use href="#next"/></svg></button>
+  </nav>
+</dialog>
+<script>
+const cast = [
+  {
+    "key": "tsukioka",
+    "name": "츠키오카 세이지",
+    "role": "퇴직한 시내버스 기사",
+    "age": 68,
+    "gender": "남",
+    "profile": "막차를 몰고 오면 아버지가 골목 쪽 자리에 물 한 컵을 놓아 주셨다.",
+    "favorite": "파가 달게 익은 네기마와 생맥주",
+    "signature": "저 버스는 아직 이 골목으로 다니는군.",
+    "origin": "father",
+    "habit": "약속에는 늘 한 정거장만큼 일찍 온다. 회중시계를 닫고 나서야 느긋하게 웃는다."
+  },
+  {
+    "key": "ren",
+    "name": "후지타 렌",
+    "role": "작은 게임을 만드는 앱 개발자",
+    "age": 31,
+    "gender": "남",
+    "profile": "불 켜진 창문을 그리러 왔다가 아키의 가게 안쪽이 궁금해졌다.",
+    "favorite": "한 알씩 천천히 먹는 소금 모모",
+    "signature": "걷다가 불 켜진 집을 보는 거요. 아직은 걷기밖에 안 돼요.",
+    "origin": "aki",
+    "habit": "낯을 가린다. 할 말이 막히면 꺼진 게임기의 방향키로 골목을 걷는다."
+  },
+  {
+    "key": "mio",
+    "name": "이시다 미오",
+    "role": "신입 교육을 맡은 개발자",
+    "age": 34,
+    "gender": "여",
+    "profile": "퇴근 뒤에도 울리는 알림을 피해 아키가 내준 자리에 가방을 내려놓았다.",
+    "favorite": "식기 전에 한입에 먹는 네기마",
+    "signature": "오늘 점심을 세 번 데웠어요. 신입이 질문할 때마다 일어나서요.",
+    "origin": "aki",
+    "habit": "다른 사람의 일까지 챙긴다. 머리에 꽂은 빨간 연필을 찾느라 가방을 몽땅 비우곤 한다."
+  },
+  {
+    "key": "sae",
+    "name": "모리 사에",
+    "role": "골목 꽃집 주인",
+    "age": 47,
+    "gender": "여",
+    "profile": "아버지에게 짧은 꽃 한 송이를 건네면 다음 날 간장병 옆에 꽂혀 있었다.",
+    "favorite": "구운 대파부터 빼 먹는 네기마",
+    "signature": "한 송이만 있어야 설거지할 때 덜 걸린대요. 듣고 웃었어요.",
+    "origin": "father",
+    "habit": "남을 축하하는 일엔 선수다. 정작 자기 몫의 꽃은 늘 귀에 한 송이만 꽂는다."
+  },
+  {
+    "key": "hayato",
+    "name": "오노 하야토",
+    "role": "골목 배송 기사",
+    "age": 26,
+    "gender": "남",
+    "profile": "낮마다 지나치던 가게에 불이 켜진 걸 보고, 배송 가방을 멘 채 아키에게 저녁을 청했다.",
+    "favorite": "걸어온 뒤 아삭한 양배추 사라다",
+    "signature": "오늘은 다음 주소를 안 보고 앉아 있었네요.",
+    "origin": "aki",
+    "habit": "성미가 급해서 자리에 앉아서도 가방을 메고 있다. 웃을 때는 두 눈이 쏙 사라진다."
+  },
+  {
+    "key": "genji",
+    "name": "시바타 겐지",
+    "role": "철물점 주인",
+    "age": 55,
+    "gender": "남",
+    "profile": "아버지와 가게 문을 달았다. 맞지 않는 나사 하나를 두고 아직도 할 말이 많다.",
+    "favorite": "타레가 가장자리에 눌어붙은 모모",
+    "signature": "서랍엔 꼭 있을 것 같은데.",
+    "origin": "father",
+    "habit": "무뚝뚝해도 헐거운 나사 하나를 못 지나친다. 귀 뒤엔 치수 적을 연필이 늘 있다."
+  },
+  {
+    "key": "akane",
+    "name": "고바야시 아카네",
+    "role": "수선집 견습생",
+    "age": 29,
+    "gender": "여",
+    "profile": "아버지 때부터 부모님 손을 잡고 오던 단골. 의자에 무릎을 꿇고 앉으면 카운터 흠집이 딱 눈높이였다.",
+    "favorite": "파와 닭을 번갈아 먹는 소금 네기마",
+    "signature": "오늘은 바느질보다 뜯는 걸 더 했어요.",
+    "origin": "father",
+    "habit": "완벽하게 맞을 때까지 몇 번이고 다시 한다. 생각에 잠기면 소맷단을 맞춘다."
+  },
+  {
+    "key": "naoko",
+    "name": "세키 나오코",
+    "role": "라디오 수리공",
+    "age": 49,
+    "gender": "여",
+    "profile": "아버지와 야구 중계를 듣던 라디오를 고쳤다. 점수보다 관중 소리를 기억한다.",
+    "favorite": "한 입 깨물면 소리가 나는 토리카와",
+    "signature": "오늘 손님은 잡음도 남겨 달라네요.",
+    "origin": "father",
+    "habit": "작은 소리도 흘려듣지 않는다. 흥미가 생기면 확대경을 올리고 턱을 괸다."
+  },
+  {
+    "key": "shun",
+    "name": "미즈노 슌",
+    "role": "자전거 정비사",
+    "age": 25,
+    "gender": "남",
+    "profile": "고장 난 자전거를 끌고 지나가다 아키가 일러 준 처마 밑에 세웠다.",
+    "favorite": "일을 마친 뒤 따끈한 소금 모모",
+    "signature": "자전거 가게에서 일하는데, 제 자전거는 끌고 왔네요.",
+    "origin": "aki",
+    "habit": "자기 일은 늘 뒷전이다. 남의 자전거 얘기에 신이 나면 코에 붙인 반창고가 들썩인다."
+  },
+  {
+    "key": "daichi",
+    "name": "기타 다이치",
+    "role": "역 앞 헌책방 주인",
+    "age": 37,
+    "gender": "남",
+    "profile": "가게를 다시 연 아키에게 책을 펴도 되겠느냐고 물었다. 그날의 주문표가 새 책갈피가 됐다.",
+    "favorite": "책장에 기름이 안 묻게 한입에 먹는 모모",
+    "signature": "두 쪽만 읽어도 책갈피는 한 장 필요하거든요.",
+    "origin": "aki",
+    "habit": "손때 묻은 것을 아낀다. 헌책의 금박이 더 벗겨질까 두 손으로 받쳐 든다."
+  },
+  {
+    "key": "toru",
+    "name": "시오다 도루",
+    "role": "목욕탕 주인",
+    "age": 53,
+    "gender": "남",
+    "profile": "목욕탕 분실물 상자를 비울 때마다 아버지와 주인 없는 열쇠를 맞춰 보곤 했다.",
+    "favorite": "거품이 콧수염처럼 붙는 생맥주",
+    "signature": "분실물 하나 찾습니다. 주인은 접니다.",
+    "origin": "father",
+    "habit": "제 물건을 자주 잃어버린다. 웃음이 터질 때마다 목에 건 사물함 열쇠가 달그락댄다."
+  },
+  {
+    "key": "chiyo",
+    "name": "가타기리 치요",
+    "role": "단관 극장 매표원",
+    "age": 51,
+    "gender": "여",
+    "profile": "야간 상영이 끝난 뒤 아버지에게 영화 결말을 딱 한 장면씩 들려줬다.",
+    "favorite": "마지막 한 점까지 바삭한 토리카와",
+    "signature": "자, 여기서 암전. 결말은 다음 편에요.",
+    "origin": "father",
+    "habit": "이야기를 끊을 때를 기막히게 안다. 모자 깃을 살짝 기울이면 다음 편을 기다려야 한다."
+  },
+  {
+    "key": "fumi",
+    "name": "나루세 후미",
+    "role": "마을 소식지 편집자",
+    "age": 46,
+    "gender": "여",
+    "profile": "첫 호부터 아버지의 짧은 광고를 실었다. 광고료는 꼬치 값과 꼭 따로 치렀다.",
+    "favorite": "한 줄로 가지런히 꿴 타레 네기마",
+    "signature": "정정합니다. 제가 배가 고픈 겁니다.",
+    "origin": "father",
+    "habit": "유머가 건조하다. 안경을 내리고 짧게 한마디 한 뒤 상대의 표정을 살핀다."
+  },
+  {
+    "key": "katsu",
+    "name": "호리 가쓰오",
+    "role": "축제 북 수선 장인",
+    "age": 57,
+    "gender": "남",
+    "profile": "축제 전날 아버지와 탁자를 두드리며 골목 행진의 첫 박을 맞췄다.",
+    "favorite": "소리 나게 부서지는 토리카와 끝",
+    "signature": "둥, 둥, 짝. 마지막 짝은 자네 몫이야.",
+    "origin": "father",
+    "habit": "처음 보는 사람도 합주에 끌어들인다. 장단은 늘 오른손 두 손가락으로 시작한다."
+  },
+  {
+    "key": "kei",
+    "name": "우노 케이",
+    "role": "우편 배달원",
+    "age": 27,
+    "gender": "남",
+    "profile": "매일 우편함을 확인하던 아키에게 빈손으로도 인사하러 들어왔다.",
+    "favorite": "한 장씩 접어 먹는 양배추 사라다",
+    "signature": "오늘은 제가 수취인이에요.",
+    "origin": "aki",
+    "habit": "쑥스러워도 먼저 인사한다. 편지를 건넬 때처럼 두 손을 모으고 대답을 기다린다."
+  },
+  {
+    "key": "rin",
+    "name": "하세 린",
+    "role": "라디오극 효과음 기사",
+    "age": 28,
+    "gender": "여",
+    "profile": "가게 문을 열 때 울리는 작은 종소리를 듣고 아키에게 녹음을 부탁했다.",
+    "favorite": "얼음이 맑게 울리는 하이볼",
+    "signature": "딸랑. 방금 그 뒤에 숨소리 들렸어요?",
+    "origin": "aki",
+    "habit": "궁금한 소리가 나면 말을 뚝 멈춘다. 헤드폰 한쪽을 들고 소리가 사라질 때까지 듣는다."
+  },
+  {
+    "key": "sota",
+    "name": "이누이 소타",
+    "role": "산책 지도 교정자",
+    "age": 33,
+    "gender": "남",
+    "profile": "지도에서 사라진 골목을 확인하러 와서 아키에게 동네 이름을 물었다.",
+    "favorite": "파의 단맛을 따라 먹는 타레 네기마",
+    "signature": "실례합니다. 제가 지금 지도 밖에 있어서요.",
+    "origin": "aki",
+    "habit": "길을 잃어야 표정이 밝아진다. 모자에 단 나침반보다 처음 보는 길을 믿는다."
+  },
+  {
+    "key": "nagi",
+    "name": "사카이 나기",
+    "role": "수족관 사육사",
+    "age": 32,
+    "gender": "여",
+    "profile": "수족관 폐관 뒤 조용히 식사할 곳을 찾다 아키와 물고기 얘기를 시작했다.",
+    "favorite": "그릇 맨 아래 숨은 양배추 속잎",
+    "signature": "오늘의 관찰 기록. 손님 한 명, 무사히 착석.",
+    "origin": "aki",
+    "habit": "말수는 적어도 작은 변화를 먼저 알아본다. 관찰할 때 불가사리 핀 쪽으로 고개가 기운다."
+  }
+];
+const extras = [
+  ['빨간 두건','빨간 물방울무늬 두건과 파란 꽃무늬 셔츠, 노란 앞치마가 눈에 띈다. 눈을 꼭 감고 크게 웃는다.'],
+  ['갈색 중절모','갈색 중절모와 동그란 안경, 자줏빛 셔츠에 짙은 조끼를 걸쳤다. 두 팔을 포개고 조용히 웃는다.'],
+  ['남색 빵모자','안경 너머로 눈을 반짝인다. 남색 모자 아래로 양 갈래로 땋은 머리가 두꺼운 니트 위에 늘어진다.'],
+  ['노란 우비','빨간 털모자에 노란 우비, 파란 줄무늬 셔츠 차림이다. 두 손을 모으고 환하게 웃는다.'],
+  ['초록 재킷','짧은 은빛 머리와 초록 귀걸이가 돋보인다. 녹색 재킷 위로 굵은 금빛 목걸이를 걸쳤다.'],
+  ['검은 조끼','높게 올린 머리와 붉은 셔츠, 체크무늬 넥타이에 짙은 가죽 조끼를 걸쳤다. 팔짱을 끼고 눈썹 한쪽을 치켜올린다.'],
+];
+const labels = {father:'아버지 때부터',aki:'아키와 만난 손님',extra:'엑스트라'};
+const palettes = [
+  ['#59402b','#986039'], ['#30333d','#605379'], ['#492b2b','#934b3f'],
+  ['#475044','#87865c'], ['#472a20','#985230'], ['#2e4240','#657159'],
+];
+const people = cast.concat(extras.map(([name,profile],i)=>({
+  name,profile,origin:'extra',role:'이름 없는 손님',key:'extra-'+(i+1),
+}))).map((person,i)=>({
+  ...person, no:String(i+1).padStart(2,'0'), variant:i%6+1,
+  x:i%3, y:Math.floor(i%6/3), sheet:['regulars-a','regulars-b','regulars-c','extras'][Math.floor(i/6)],
+}));
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const narrow=matchMedia('(max-width:900px)');
+const grid=$('#grid'),desk=$('#desk'),profile=$('#profile'),detail=$('#detailModal'),viewer=$('#viewer');
+const input=$('#find'), filters=$$('[data-group]');
+let group='all', list=people, selected=people[0];
+function setArt(el,p){
+  el.style.setProperty('--sheet','url("'+p.sheet+'.png")');
+  el.style.setProperty('--x',p.x*50+'%');
+  el.style.setProperty('--y',p.y*100+'%');
+}
+function card(p){
+  const b=document.createElement('button');
+  b.className='tile'; b.dataset.key=p.key;
+  b.innerHTML='<span class="thumb"><span class="art"></span><span class="no"></span></span><span class="caption"><b></b><small><i></i></small></span>';
+  b.querySelector('.no').textContent=p.no;
+  b.querySelector('b').textContent=p.name;
+  b.querySelector('small').append(labels[p.origin]);
+  const pair=palettes[(Number(p.no)-1)%palettes.length];
+  b.style.setProperty('--tone',pair[0]); b.style.setProperty('--glow',pair[1]);
+  b.style.setProperty('--dot',({father:'#e4b16f',aki:'#94c7aa',extra:'#d7a5b3'})[p.origin]);
+  setArt(b,p);
+  b.addEventListener('click',()=>{
+    choose(p);
+    if(narrow.matches){
+      detail.append(profile); detail.showModal(); detail.scrollTop=0;
+    }
+  });
+  return b;
+}
+const tiles=new Map(people.map(p=>[p,card(p)]));
+function choose(p){
+  if(!p)return;
+  tiles.get(selected)?.removeAttribute('aria-current');
+  selected=p; tiles.get(p).setAttribute('aria-current','true');
+  const extra=p.origin==='extra';
+  $('#origin').textContent=labels[p.origin];
+  $('#serial').textContent='No. '+p.no;
+  $('#name').textContent=p.name;
+  $('#meta').textContent=extra?'엑스트라 0'+p.variant:p.age+'세 · '+p.gender;
+  $('#job').textContent=p.role;
+  $('#story').textContent=[p.profile,p.habit].filter(Boolean).join(' ');
+  $('#line').hidden=extra;
+  $('#line').textContent=extra?'':'“'+p.signature+'”';
+  $('.taste b').textContent=extra?'설정':'취향';
+  $('#taste').textContent=extra?'고정 사연과 대사, 취향이 없는 손님입니다.':p.favorite;
+  $('.position').textContent=String(list.indexOf(p)+1).padStart(2,'0')+' / '+String(list.length).padStart(2,'0');
+  for(const button of $$('[data-step]'))button.disabled=list.length===1;
+  setArt($('#zoom'),p); setArt($('#large'),p);
+  $('#largeName').textContent=p.name;
+  $('#large .art').setAttribute('aria-label',p.name+' 원화');
+  $('#source').textContent=p.sheet+'.png　·　'+(p.y+1)+'행 '+(p.x+1)+'열　·　512 × 512';
+  if(!narrow.matches && !viewer.open && desk.getBoundingClientRect().top + desk.offsetHeight > innerHeight){
+    const rect=desk.getBoundingClientRect();
+    if(rect.height < innerHeight-16 && scrollY>0)desk.scrollIntoView({block:'nearest'});
+  }
+}
+function draw(){
+  const q=input.value.trim().toLowerCase();
+  const matches=people.filter(p=>[p.name,p.role,p.habit,p.favorite,p.signature,p.profile,labels[p.origin],p.no].join(' ').toLowerCase().includes(q));
+  for(const f of filters){
+    const type=f.dataset.group;
+    f.querySelector('small').textContent=matches.filter(p=>type==='all'||p.origin===type).length;
+    f.setAttribute('aria-pressed',String(type===group));
+  }
+  list=matches.filter(p=>group==='all'||p.origin===group);
+  grid.replaceChildren(...list.map(p=>tiles.get(p)));
+  $('#empty').hidden=!!list.length; desk.hidden=!list.length;
+  if(list.length)choose(list.includes(selected)?selected:list[0]);
+}
+function move(delta){
+  if(list.length<2)return;
+  choose(list[(list.indexOf(selected)+delta+list.length)%list.length]);
+  if(!viewer.open&&!detail.open){
+    const tile=tiles.get(selected);
+    tile.scrollIntoView({block:'nearest'});
+    if(document.activeElement?.classList.contains('tile'))tile.focus({preventScroll:true});
+  }
+}
+filters.forEach(b=>b.onclick=()=>{group=b.dataset.group;draw()});
+input.oninput=draw;
+$('#reset').onclick=()=>{group='all';input.value='';draw();input.focus()};
+$$('[data-step]').forEach(b=>b.onclick=()=>move(Number(b.dataset.step)));
+$('#zoom').onclick=()=>viewer.showModal();
+$('#detailClose').onclick=()=>detail.close();
+$('#viewerClose').onclick=()=>viewer.close();
+detail.addEventListener('close',()=>desk.append(profile));
+narrow.addEventListener('change',()=>{if(!narrow.matches&&detail.open)detail.close()});
+for(const d of [viewer,detail])d.addEventListener('click',e=>{
+  if(e.target!==d)return;
+  const r=d.getBoundingClientRect();
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();
+});
+$$('[data-bg]').forEach(b=>b.onclick=()=>{
+  $('#large').className=b.dataset.bg;
+  $$('[data-bg]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+});
+document.addEventListener('keydown',event=>{
+  if(event.target===input||event.altKey||event.metaKey||event.ctrlKey)return;
+  if(event.key==='ArrowLeft'||event.key==='ArrowRight'){
+    event.preventDefault();move(event.key==='ArrowLeft'?-1:1);
+  }
+});
+draw();
+</script>
+</body>
+</html>

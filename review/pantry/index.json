@@ -1,0 +1,350 @@
+{
+  "status": "review",
+  "format": "sRGB RGBA8",
+  "anchor": [
+    0.5,
+    0.87
+  ],
+  "sources": {
+    "counter.png": {
+      "width": 1774,
+      "height": 887,
+      "sha256": "d1d011a81da0de749bcac07130a715d36b3fddb1dfa4a6ba5d9817d5df270187"
+    },
+    "pairs.png": {
+      "width": 1774,
+      "height": 887,
+      "sha256": "5bbae15a5bdd772fc82b3c4e046586c775f70a7cf73309e0fc391fc8a0cbcfcf"
+    },
+    "wings.png": {
+      "width": 1254,
+      "height": 1254,
+      "sha256": "80581fe7d92db56b806dcec1457fad281bf0c9391b2b467453af35cc40480fbf"
+    },
+    "wide.png": {
+      "width": 2139,
+      "height": 735,
+      "sha256": "3a425c7185a745ddf593fefbbdb2b39385ff2bd0ad75468d2ba3b1c34d282f04"
+    },
+    "roll.png": {
+      "width": 2172,
+      "height": 724,
+      "sha256": "f820bf810d63eb38026fc505437d4c9ca658b7f549f22ce6fa48c8f98587e7ef"
+    },
+    "garden.png": {
+      "width": 1774,
+      "height": 887,
+      "sha256": "aa812c4721b72460650863ed582f033469a254272ad84a9a0ade9cb52d1a518c"
+    }
+  },
+  "files": {
+    "bin-sticks-r1-b1.png": {
+      "source": "counter.png",
+      "left": 49,
+      "top": 115,
+      "width": 346,
+      "height": 670,
+      "bounds": [
+        3,
+        4,
+        341,
+        665
+      ],
+      "sha256": "e25e9cdafe7b755e527068581a5760540c4e113b363bf72afb5ab9b3eaf1e73f"
+    },
+    "bin-skin-r1-b1.png": {
+      "source": "counter.png",
+      "left": 493,
+      "top": 115,
+      "width": 346,
+      "height": 670,
+      "bounds": [
+        4,
+        4,
+        341,
+        665
+      ],
+      "sha256": "f05a33537fd8d5768ae46acc3274b0c1952bc177208285d2c89e61627b61a0bc"
+    },
+    "bin-chicken-r1-b1.png": {
+      "source": "counter.png",
+      "left": 936,
+      "top": 115,
+      "width": 346,
+      "height": 670,
+      "bounds": [
+        4,
+        4,
+        341,
+        665
+      ],
+      "sha256": "cc0144dd22387a133852693966977e6db5574ba2b7b19a44198b0b0791168ba4"
+    },
+    "bin-leek-r1-b1.png": {
+      "source": "counter.png",
+      "left": 1380,
+      "top": 115,
+      "width": 346,
+      "height": 670,
+      "bounds": [
+        4,
+        4,
+        341,
+        665
+      ],
+      "sha256": "ee12d3556dc8b9b59d78f146e01d52c4d43be26a13d1e701ac17b5a9b8656a70"
+    },
+    "bin-pepper-r1-b1.png": {
+      "source": "pairs.png",
+      "left": 48,
+      "top": 113,
+      "width": 349,
+      "height": 670,
+      "bounds": [
+        3,
+        3,
+        344,
+        666
+      ],
+      "sha256": "f6bdc88ae6a7a5c38ed97339147f74b32ae47000cbd5d4372ca8d567b5fe9b89"
+    },
+    "bin-cartilage-r1-b1.png": {
+      "source": "pairs.png",
+      "left": 492,
+      "top": 113,
+      "width": 349,
+      "height": 670,
+      "bounds": [
+        3,
+        3,
+        344,
+        666
+      ],
+      "sha256": "ed6ff97e1d7fe75fa1e4a1c1d8f8e3f1659194755de8e04ab420a03c241caa61"
+    },
+    "bin-breast-r1-b1.png": {
+      "source": "pairs.png",
+      "left": 934,
+      "top": 113,
+      "width": 349,
+      "height": 670,
+      "bounds": [
+        3,
+        3,
+        345,
+        666
+      ],
+      "sha256": "e32de622adefea208811eefce9620fc13754e27c8872db7866df335e269329f0"
+    },
+    "bin-liver-r1-b1.png": {
+      "source": "pairs.png",
+      "left": 1379,
+      "top": 113,
+      "width": 349,
+      "height": 670,
+      "bounds": [
+        3,
+        3,
+        344,
+        666
+      ],
+      "sha256": "601f870ba0656f00ec04156e0e4625e1a5c7c0eaac9e3e40908d358818292c06"
+    },
+    "bin-wing-r1-b1.png": {
+      "source": "wings.png",
+      "left": 92,
+      "top": 95,
+      "width": 480,
+      "height": 977,
+      "bounds": [
+        3,
+        3,
+        476,
+        973
+      ],
+      "sha256": "e915791d84f02f6df6f6e225e5784558d28e57218ee732eb75de1fe2f0a660e8"
+    },
+    "bin-wingReverse-r1-b1.png": {
+      "source": "wings.png",
+      "left": 679,
+      "top": 95,
+      "width": 480,
+      "height": 977,
+      "bounds": [
+        3,
+        3,
+        476,
+        973
+      ],
+      "sha256": "08ffb6e62975ec58d1ae67b702a4afb6282d2b1f4bfc3bdb2a39416b1bf20f5a"
+    },
+    "bin-heart-r1-b1.png": {
+      "source": "wide.png",
+      "left": 10,
+      "top": 78,
+      "width": 514,
+      "height": 571,
+      "bounds": [
+        4,
+        3,
+        510,
+        567
+      ],
+      "sha256": "915dba060fc37d4b9fa501a57382f03f5200702850cfb05aeebfa1e270ce80e7"
+    },
+    "bin-gizzard-r1-b1.png": {
+      "source": "wide.png",
+      "left": 545,
+      "top": 78,
+      "width": 514,
+      "height": 571,
+      "bounds": [
+        3,
+        3,
+        510,
+        567
+      ],
+      "sha256": "5737f85053dab8ba148085fcdec0514ba9d1082596a87bb054dcc691705efa05"
+    },
+    "bin-tender-r1-b1.png": {
+      "source": "wide.png",
+      "left": 1080,
+      "top": 78,
+      "width": 514,
+      "height": 571,
+      "bounds": [
+        4,
+        3,
+        510,
+        567
+      ],
+      "sha256": "24089065f65cf2df9b26e8e43f2d76ad4c0ebfca1b4a9aa25fb9160b774f745b"
+    },
+    "bin-mince-r1-b1.png": {
+      "source": "wide.png",
+      "left": 1615,
+      "top": 78,
+      "width": 514,
+      "height": 571,
+      "bounds": [
+        4,
+        3,
+        509,
+        567
+      ],
+      "sha256": "ef0e77c78ffc0f4cfbad43ee561ba2803bd5a035ffb4ebacfdff82f713454ada"
+    },
+    "bin-neck-r1-b1.png": {
+      "source": "roll.png",
+      "left": 31,
+      "top": 86,
+      "width": 686,
+      "height": 569,
+      "bounds": [
+        3,
+        3,
+        682,
+        565
+      ],
+      "sha256": "eeb3551f78535390a0541280619f2e41e6cf1c7c1c53629eca2b1b64e9da16a4"
+    },
+    "bin-tail-r1-b1.png": {
+      "source": "roll.png",
+      "left": 745,
+      "top": 86,
+      "width": 686,
+      "height": 569,
+      "bounds": [
+        3,
+        3,
+        682,
+        565
+      ],
+      "sha256": "a7e05cb2e2f0bfb81d435b8cc22938fc2b64585d02f4631c64434fe64c06a145"
+    },
+    "bin-shiso-r1-b1.png": {
+      "source": "roll.png",
+      "left": 1460,
+      "top": 86,
+      "width": 686,
+      "height": 569,
+      "bounds": [
+        3,
+        3,
+        682,
+        565
+      ],
+      "sha256": "76314a65bca594b24a61cf31a3214a60e7c6b408592125bf889e7934434e416c"
+    },
+    "bin-onion-slim-r1-b1.png": {
+      "source": "garden.png",
+      "left": 58,
+      "top": 112,
+      "width": 291,
+      "height": 663,
+      "bounds": [
+        3,
+        3,
+        285,
+        659
+      ],
+      "sha256": "d3b457ea4bce2e7286fcc0625bf713e2f3a177b83aeb157735a7207eb6679dab"
+    },
+    "bin-eggplant-slim-r1-b1.png": {
+      "source": "garden.png",
+      "left": 401,
+      "top": 112,
+      "width": 291,
+      "height": 663,
+      "bounds": [
+        3,
+        4,
+        287,
+        659
+      ],
+      "sha256": "1701f64955f823841f4480101559c708d56e9c362c5ba6c0ac8aab989efe6e1f"
+    },
+    "bin-chicken-slim-r1-b1.png": {
+      "source": "garden.png",
+      "left": 742,
+      "top": 112,
+      "width": 291,
+      "height": 663,
+      "bounds": [
+        3,
+        3,
+        287,
+        659
+      ],
+      "sha256": "18df95d72bc0f458d65ce66d8745e253a4023751b2a60871030e51f9a3d2464c"
+    },
+    "bin-okra-slim-r1-b1.png": {
+      "source": "garden.png",
+      "left": 1081,
+      "top": 112,
+      "width": 291,
+      "height": 663,
+      "bounds": [
+        3,
+        3,
+        286,
+        659
+      ],
+      "sha256": "fd265eef180521e7b3d9b381bd0690e6f10874130d0420c0ef1bfc219cfcc297"
+    },
+    "bin-tomato-slim-r1-b1.png": {
+      "source": "garden.png",
+      "left": 1423,
+      "top": 112,
+      "width": 291,
+      "height": 663,
+      "bounds": [
+        3,
+        4,
+        286,
+        659
+      ],
+      "sha256": "e9248acbcb41fdaa1863f9a6c012ed6d6b909e3b22e2b0a50a417648655a1e05"
+    }
+  }
+}
