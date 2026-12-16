@@ -1,0 +1,1017 @@
+{
+  "sources": {
+    "classic": "497e645818b633bd4f086299726a1cd46638879f601d1a63dae570a109653bd8",
+    "whole": "a691a57bafc5957ec78857739a5e3b2fd290eab7123383c0697e246cb094c388",
+    "toppings": "62665dd9e6f3ff06606722312c636871291c6a677a7f3ea5631679e98f2bb4ba",
+    "tare": "71a20f450da7e31d7f966c8e718b83f0f21fafe36ab1472603c5b6bc63cf2567",
+    "mise": "d3b30018feb09f275f3d32d4dda9290e7c051d040320ded05a42ad624e8bff36",
+    "sizzle": "ecce90f900730213ff27f0af9316049b015c2bf00b151f8294466a3c6c188027",
+    "binchotan": "97c9adb31ffb74e145ca04503882becdf17de049ab147885bba34870187a0f38",
+    "over": "368cd2ff1a9cd937a96e7a0f2f8e370789ba5b184a54411d4e34ebb90364c762",
+    "burnt": "1447b934043d78fa4351f6bfb05acfacdec75b1b79530daab5a79caa4a67bd3f",
+    "momo": "91a3d0f8263b98af2394af93f9afc6f39d465b41a2c093e1249e6073c215ddf8",
+    "plate": "27135460b14d4f31ac8083ab908e74214697fb0350cb7672a74975243066edf7"
+  },
+  "files": {
+    "spr-shishito-assembly-progress-0-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b010347c378b6b8b87ad06e5eac964435ed6e6c6662a72f40b8b81f891a3638a"
+    },
+    "spr-shishito-assembly-progress-1-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "a0e34eb2b695eb3f209aec5640733c79b4e4e9fdba9531f6151cb43e7c4d9d74"
+    },
+    "spr-shishito-assembly-progress-2-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "9f4451d01ca235d86e075a16f02a041ad0483a749a04011300b98d719ecd7f3d"
+    },
+    "spr-shishito-assembly-progress-3-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b7d389b2a7b022880d828b7225dd929e48fc057b2a7b992068d51c407a9908a9"
+    },
+    "spr-shishito-assembly-progress-4-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "cabe5bfb1dcaee648fd5c63f32fadc39b401c4c254b54764b3dc126c6aeec15a"
+    },
+    "spr-shishito-grill-raw-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "8c699e054979a64577cf047f6a8b4d59400acee87a61655aa3f5fb5bd2757c06"
+    },
+    "order-icon-shishito-r1-b1.png": {
+      "width": 256,
+      "height": 256,
+      "sha256": "65b81ccad0b92c1c73ad522f54c25893acc69e61d342d6af1aa64495ee3acbd0"
+    },
+    "spr-shishito-grill-cooking-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "c0f3231f7bbbe15ab1af9672b236702c1b8d094d79c9195efc87144c314a3bb7"
+    },
+    "spr-shishito-grill-proper-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "edfcb444358758e936f901820b5cf70071708461da5639f9eb2962f5300d176b"
+    },
+    "pr-shishito-served-1-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "0d146a613cfc2ee1a3506b34cc7191e3db0bc0fd5b5d165b3eeab3ce23ee0203"
+    },
+    "pr-shishito-served-2-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "b5ea210b4d7b32cca572de2427c17c394d7fa9fdaa7500c8e08ed52ada95e2b5"
+    },
+    "spr-shishito-grill-overcooked-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "f35e8c663dc1ea265cfd9b046aa8309bca2dd4a688d3c7863e81549097596e20"
+    },
+    "spr-shishito-grill-burnt-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "d7258332e734758ecb8def6cdf0013fac10b9ebf4925137c2b0418ef01b21f69"
+    },
+    "spr-shishito-grill-raw-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "fb2943e61a9a5ae56f9ea957b60c873b79b72a44383126f39b149911d2bf209f"
+    },
+    "spr-shishito-grill-cooking-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "1d7fccbf37725195222ab9ca05240e417382512002abe2071e3fcdde87eb938d"
+    },
+    "spr-shishito-grill-proper-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "86753e15457f99dc9b761c3324b6ab036f9f4db208dc21972f60ce3eb17327eb"
+    },
+    "pr-shishito-served-1-tare-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "056ca0e4dcbfc4c499d12e3951bf12ae4850734bef528c2c0231e30bbf945603"
+    },
+    "pr-shishito-served-2-tare-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "b4f9ce56849d5c808553c22aded00852f28f45209ba687ff16f5de3a08129477"
+    },
+    "spr-shishito-grill-overcooked-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "829c2a3223ef85fff3d8bc571c1b3ec711fe448e13850473a3b2d395410430fc"
+    },
+    "spr-shishito-grill-burnt-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "12a82041d0ad569bec6a5ceaa5798e3f35b69a02246cc4d3f8f1f1551e2dc359"
+    },
+    "spr-yagen-assembly-progress-0-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b010347c378b6b8b87ad06e5eac964435ed6e6c6662a72f40b8b81f891a3638a"
+    },
+    "spr-yagen-assembly-progress-1-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "5572b72aff91299de37aedfc373b37b1819fb3f58d95af3a64d6571317a83977"
+    },
+    "spr-yagen-assembly-progress-2-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "5962f45dbc96dcb09f9bfd1298ffb072b1c4a6057d2af32982cdc572c4a6b61d"
+    },
+    "spr-yagen-assembly-progress-3-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "4d60d97ed6dc073c5ddc43a2a98f714edbe69b4a0823671ab04f8ac8bd9367be"
+    },
+    "spr-yagen-assembly-progress-4-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "635f30b7dc24e743a7b5ddf39a12e6ed14cf9799603f798187ffcc9d532a5dd3"
+    },
+    "spr-yagen-grill-raw-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "5bd3d3ea4c65415c45f68e5c4412c9028d0d654e4f59ece0b2e34702a3e76b18"
+    },
+    "order-icon-yagen-r1-b1.png": {
+      "width": 256,
+      "height": 256,
+      "sha256": "bc9ae716c1a20497b452a949d7cb39d0e02d962fb349bf0375cf0d42060fa182"
+    },
+    "spr-yagen-grill-cooking-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b9852e79fbea8b67cb2a6ba45bb122e2888135b67cd8f2b4cb3dbb8d33f926ec"
+    },
+    "spr-yagen-grill-proper-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "0bcd1704f7d0bfbe4d72b7d7ba5cf2e76e13d3c127aba8fe42e19ad7e2087065"
+    },
+    "pr-yagen-served-1-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "5885bfc454e054c1226a4f0bb0b46d80e37880b7eebb837e0b927985f8cc8617"
+    },
+    "pr-yagen-served-2-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "629041bfd92331222dc8486c703ceb594e9c3f8ea1f9b1705ee650b739da26fc"
+    },
+    "spr-yagen-grill-overcooked-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "08a5d98916020049f391085610fd6f3efef2425b25074e76f46f70444b13480f"
+    },
+    "spr-yagen-grill-burnt-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "15c07e75a88579607902be2b5f9c6e73a15a7b3eae17d0d9e9710681367dce9a"
+    },
+    "spr-sunagimo-assembly-progress-0-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b010347c378b6b8b87ad06e5eac964435ed6e6c6662a72f40b8b81f891a3638a"
+    },
+    "spr-sunagimo-assembly-progress-1-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "5cc087b3b59ddb8cfba8a8907de84d3d6c423094f3d0d76a9b5baef3349577a9"
+    },
+    "spr-sunagimo-assembly-progress-2-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "a36c2aad0e7c4782f14b7856d3ab00c0d7b91a7a316a891ce54450caf56d308a"
+    },
+    "spr-sunagimo-assembly-progress-3-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "f35895fd4b7cf075c85d1617edeb4ede041918c91e4ac10bf0f0894051da86d6"
+    },
+    "spr-sunagimo-grill-raw-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "2658dbea500b9616badf7de1106869f50c7d86bf77c44d81963884dd769a91b6"
+    },
+    "order-icon-sunagimo-r1-b1.png": {
+      "width": 256,
+      "height": 256,
+      "sha256": "43d023e55b5f18f60c1fc1b4fee43f9faf7a7fd8c3a18c2ac3e5ced9cbc235b8"
+    },
+    "spr-sunagimo-grill-cooking-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "6641ebbba15658e8bf1cc03cb52cbe4b155412a7f9987dca804705a12e82f4d7"
+    },
+    "spr-sunagimo-grill-proper-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "8af121c853fde8a8fbc5826b1d7869a6d5f0339fca1b5d6ddbe6a21974837129"
+    },
+    "pr-sunagimo-served-1-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "0a7c955e22cb9ae226d7a660902e0d4cabdeadb24576ae32dbaeee08a6928917"
+    },
+    "pr-sunagimo-served-2-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "f95f0f350eadfb1729f8fe6a9a4b99421e7a61fd7cbbf48fcaaf4ade3f361ea0"
+    },
+    "spr-sunagimo-grill-overcooked-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "3aeb9e03befcd58bb981365b570ff809a0851d1d3ee354a81fde9343def33648"
+    },
+    "spr-sunagimo-grill-burnt-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "276a04eaf4afa79e50c298d9c69f09840873b976931da721bbef2c3878234efb"
+    },
+    "spr-sunagimo-grill-raw-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "48fcbfdcbb0abd76d00c7e1e82d66754cc3199b0c9e433e2bebf7df6c6dfd063"
+    },
+    "spr-sunagimo-grill-cooking-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "70b92d3da8eb611eca792b63f7c209388444e1ec8a1f581666ef9dd376b7d0d5"
+    },
+    "spr-sunagimo-grill-proper-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "35185149dddc1d5f7ac4da1da2b1d887da26b1e2879503e4106746a7b14e5a74"
+    },
+    "pr-sunagimo-served-1-tare-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "d9fce3223187b4c2c9ba152c88a1fd85754d6e79731cf0bd2360e17707527dca"
+    },
+    "pr-sunagimo-served-2-tare-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "2c3bfa9b93f13e7f92faed697a1d8b0a9531c038b180397ee3bf07abf4d7d8cb"
+    },
+    "spr-sunagimo-grill-overcooked-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "680aecf5b95181f6ebf286d2f4565f422e448bd8d89f6e2fed6014306a9bec8b"
+    },
+    "spr-sunagimo-grill-burnt-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "708e2bcf25b0536900e9ce9810081830cb61e32efb14ad69d61619618770731f"
+    },
+    "spr-reba_negi-assembly-progress-0-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b010347c378b6b8b87ad06e5eac964435ed6e6c6662a72f40b8b81f891a3638a"
+    },
+    "spr-reba_negi-assembly-progress-1-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "d8a0d72d12d0ff3592735e8d80d84e03b9d9677cf139c5bec7f4a30f9058eda7"
+    },
+    "spr-reba_negi-assembly-progress-2-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "ad59a3b44bd70a4b05b4f11ffe38764988002cb5cc4554c7df9bdd7e3823e53b"
+    },
+    "spr-reba_negi-assembly-progress-3-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "bcc5a657247669980f3963a947863b0ae7b7e180708d11b9eb4ee7606dec7644"
+    },
+    "spr-reba_negi-assembly-progress-4-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "4d31f981f9aaf688ff53a5751f2fb22dfc9c85e8bd1f9f47e6bbc771c4c1dd92"
+    },
+    "spr-reba_negi-grill-raw-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "6aafd3f2c53ec9638792843c0203424e1db8a2af9d287cd8b285f59995347cf7"
+    },
+    "order-icon-reba_negi-r1-b1.png": {
+      "width": 256,
+      "height": 256,
+      "sha256": "8d287fbffe43508bcd868afb64722aaaf364fa28aa89d26a5dc8e1cca4b7bd62"
+    },
+    "spr-reba_negi-grill-cooking-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "290eeb7479769f87d1526e619afe5497342a06ddba3c83c06e71a0b13a90ccbd"
+    },
+    "spr-reba_negi-grill-proper-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "c6633e66eae0421ac6f733ff582faa98bab0921f784c6bb2bbe3d451256fe37b"
+    },
+    "pr-reba_negi-served-1-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "2368da38667a66149e1d7fd3de9eaa92c6acd0f19dea47fa85413ea164392d41"
+    },
+    "pr-reba_negi-served-2-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "e6757e8d9bcef5fe0f2a23926c2154501d9cc3bb89bd86dbc20c20dd6bf4b44a"
+    },
+    "spr-reba_negi-grill-overcooked-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "5f2b406449e36fd45050e0404a6009d5f589bc9b011c4658219480e93f8063bf"
+    },
+    "spr-reba_negi-grill-burnt-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "28b6c16f796df108a931bab6e9c7bb805d1e0c982a73bd0b5c20e2f8277a2478"
+    },
+    "spr-sasami_wasabi-assembly-progress-0-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b010347c378b6b8b87ad06e5eac964435ed6e6c6662a72f40b8b81f891a3638a"
+    },
+    "spr-sasami_wasabi-assembly-progress-1-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "7d6948717723dd4fbaf1a8e0af3eb1d1c675279a823b7de9dabff4212cd1d862"
+    },
+    "spr-sasami_wasabi-assembly-progress-2-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "76fddf60fc132f72ab84b23b97962dfc8b84c5e15b118b0c537f630d3aa04cb9"
+    },
+    "spr-sasami_wasabi-assembly-progress-3-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "d49d37d8c7f9983127e440fad4c3f959d49fbc71009089b43c7cdd5ed64908ae"
+    },
+    "spr-sasami_wasabi-grill-raw-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "c4c516145067ae8ef347d9e7151d5b87df01cbab826fb193b6d20e8a355675ab"
+    },
+    "order-icon-sasami_wasabi-r1-b1.png": {
+      "width": 256,
+      "height": 256,
+      "sha256": "574853cabd1fe573f06215d6017a403e097eeddc10e7382fe78fb2cf0a763bca"
+    },
+    "spr-sasami_wasabi-grill-cooking-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "86a09b7b624344c53c3875695a43bb5503ed82fda00b80d9576012400f61e6e9"
+    },
+    "spr-sasami_wasabi-grill-proper-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "9ca3567fcf25b5d1a661e204af7903c3bb72853b41650f007a9f1702bae26d30"
+    },
+    "pr-sasami_wasabi-served-1-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "59089542f19a795778954c77c70ef6f6e75e26150b44be17fc4f495c85471a36"
+    },
+    "pr-sasami_wasabi-served-2-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "8a13ed097638f9e244edeea57dca4d8bdbf93fd7b8c22eaa3508b085fd3548dc"
+    },
+    "spr-sasami_wasabi-grill-overcooked-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "6adf478c981ffb9baef3e3c405572f4925ab9eb5579e1485c3b3bb36eab03cdf"
+    },
+    "spr-sasami_wasabi-grill-burnt-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "7f7e025dc87fc3c8aa51391b5177ab2fb67711513671fe7f6d73c150ffa75d1b"
+    },
+    "spr-hatsu-assembly-progress-0-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b010347c378b6b8b87ad06e5eac964435ed6e6c6662a72f40b8b81f891a3638a"
+    },
+    "spr-hatsu-assembly-progress-1-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "eb6c92159437bfa1b5601c1a4633ff73371bff1533963f329d18c865c05bb21d"
+    },
+    "spr-hatsu-assembly-progress-2-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "d51a7eb566579cc72c79c63bc00e834368c437f0d2929ca3115888cd319313b2"
+    },
+    "spr-hatsu-assembly-progress-3-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "700b01be32cde7fe3866a8ad3414de4f8aaecbbf03d4d1c410d68e423d3cc225"
+    },
+    "spr-hatsu-grill-raw-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b843da6669baf9d3c5ed88f60b32d9f00bab19dcb0362b0c57ef63e5bf3f0353"
+    },
+    "order-icon-hatsu-r1-b1.png": {
+      "width": 256,
+      "height": 256,
+      "sha256": "581ec2711a89ee923aa95c3bf00fb00e8edc1e3378ae6289b76847d1dd7de073"
+    },
+    "spr-hatsu-grill-cooking-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "be5f2f24ef256f99a90bb371e4e7cd8e162d2f59769283bbf2a76aeca29087b4"
+    },
+    "spr-hatsu-grill-proper-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "f46d17f6d9250fff91615e552ac444ec230e8aa258fa943c95209072a53ca1ca"
+    },
+    "pr-hatsu-served-1-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "b7d7551aa81f275844848784973e446d46cb3b669a5b69aeeb875da64b26b96b"
+    },
+    "pr-hatsu-served-2-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "096449e8edf9724eb44a52ac85d2876d8b3e885c3b49d33b0c1c942f29d0cef9"
+    },
+    "spr-hatsu-grill-overcooked-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "9090590a95d72c5fcb5f935fb22439de8bdccc71d09c99afdcc3bf8efee3ae39"
+    },
+    "spr-hatsu-grill-burnt-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "3c2763bb9eb2a5f54d76d492dce1200e8bb7863f836d56f55b97ecdd45eefef2"
+    },
+    "spr-hatsu-grill-raw-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "c474c7d102df0c7593fd6e690c0e72ab23e355afde94eb5b925f6ca453b115c0"
+    },
+    "spr-hatsu-grill-cooking-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "6a577fe4ae3fb1d1742dcc4a59ce7b2fb9004c67c0ccedaf07d553bf9760cafe"
+    },
+    "spr-hatsu-grill-proper-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "c4e27a56dc8f1631af8857b13d6af06b76ade8209ea4673c722d2154a365f0d1"
+    },
+    "pr-hatsu-served-1-tare-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "935be6b20dfe6c22f6669eb5003211cdc041fbd4003ee92378325e67113b37ae"
+    },
+    "pr-hatsu-served-2-tare-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "653be6bfbcbc4526da7332f7aedb0371e4f58a2bc573bf57bd67b84905ef2e17"
+    },
+    "spr-hatsu-grill-overcooked-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "26281b848bdf1c5a7bbdc67a3c752c41152dd060ec4d63194996e9438725889d"
+    },
+    "spr-hatsu-grill-burnt-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "f1510e89ac7b8ab916a5bd42c6b645c845a9a971e860361f3ed39f1f4024e392"
+    },
+    "spr-tsukune-assembly-progress-0-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b010347c378b6b8b87ad06e5eac964435ed6e6c6662a72f40b8b81f891a3638a"
+    },
+    "spr-tsukune-grill-raw-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "03b54c73c035616d8706f98830dfaba7b1ff35f8296d2d63675f88ac09056068"
+    },
+    "order-icon-tsukune-r1-b1.png": {
+      "width": 256,
+      "height": 256,
+      "sha256": "9646e8bc19409fbb619b2023c6502a1d153350392afd3da84b63f18618428d74"
+    },
+    "spr-tsukune-grill-cooking-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "a5647fac5c6a760a14ab7c9c9dcbbaef118287643b436dce5db77c8f5b602464"
+    },
+    "spr-tsukune-grill-proper-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "46abe8dda7f90d08c4a5aa06ac143391afef54bca1043238cf00bf7ca1189a68"
+    },
+    "pr-tsukune-served-1-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "fa75a5215d4d723ec9ca71e33081155d54157c9b277f6c163c02d64f4781804e"
+    },
+    "pr-tsukune-served-2-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "ea40f705a837fc1dce6424ee37bb648784ae16b670c30c60579cc5bc44f5c0f8"
+    },
+    "spr-tsukune-grill-overcooked-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "7a6d4f58176b16d0d966f68b9b70347722ddfb6807e4707140965f11cb6d5622"
+    },
+    "spr-tsukune-grill-burnt-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "1d9b69fd40b70cf3a265b4c8e55025f63a4bf088c738b5e4103e3102e0bd1e15"
+    },
+    "spr-tsukune-grill-raw-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "df519a7ad17ef4b57ed9f8844664e0f7f345a5f1a87961b0b6267b658a7d832c"
+    },
+    "spr-tsukune-grill-cooking-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "33e72d23e5369ed824d2f9ef3d5b1eebfae8769a5c8a8bc8f08d84beadff895d"
+    },
+    "spr-tsukune-grill-proper-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "e2be69d045cd6f67944e5289729527c30e29275f044b161dabe6d81a0b281532"
+    },
+    "pr-tsukune-served-1-tare-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "4f58eaed2dc4bbf133daef26145ae8683bcd1dca2f75e3ed6d7d720e95a681fb"
+    },
+    "pr-tsukune-served-2-tare-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "ede397d6acf31c1b3587512723c8d0cc0e345b10ff9d6298df992cb4ce96b7b8"
+    },
+    "spr-tsukune-grill-overcooked-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b4ab11f24c53f69de03cdab6bb961e678d3aa583dc932c9506446eddbb0e8bdf"
+    },
+    "spr-tsukune-grill-burnt-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "ef1e3f5859015ddbd2ba46a41c42b9010fc7e39153699d945d89d9b6483afbf8"
+    },
+    "spr-tebasaki_garlic-assembly-progress-0-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b010347c378b6b8b87ad06e5eac964435ed6e6c6662a72f40b8b81f891a3638a"
+    },
+    "spr-tebasaki_garlic-grill-raw-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "3e8f9421b414a3ac34322a2b7f4232ad6986f64cacfa32c1716f1bb209298337"
+    },
+    "order-icon-tebasaki_garlic-r1-b1.png": {
+      "width": 256,
+      "height": 256,
+      "sha256": "60279a4e73e1eced6de30ac051b8b90e3cf13f83f2c001f2b2f25684fe030344"
+    },
+    "spr-tebasaki_garlic-grill-cooking-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "01337e4d44a496b2b3d70b2a052b8c9d05b3d425755ed4848d44ef40ee9c5253"
+    },
+    "spr-tebasaki_garlic-grill-proper-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b4c8492f1be8b811099d41609fd619de9209782799c354a6c0569e41758a25f0"
+    },
+    "pr-tebasaki_garlic-served-1-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "49b120c25d1a9b28ab2eff9e06a6053768cf1b7cd3d0974b94ad2c7fa8bdd224"
+    },
+    "pr-tebasaki_garlic-served-2-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "21c39fde10df6b904ae3b001de9efe969a120ccc9ab03fc8706da3fd3fb601d3"
+    },
+    "spr-tebasaki_garlic-grill-overcooked-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "660ec3509c8af0d22d9ab41cbaac9b1faf8f7b2e927f8c78c36f5ae963dab96e"
+    },
+    "spr-tebasaki_garlic-grill-burnt-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "79d9d3194f3eb7ce0b5b4362d09bc0c7bd123bf956b778614c1670e8e500adde"
+    },
+    "spr-seseri-assembly-progress-0-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b010347c378b6b8b87ad06e5eac964435ed6e6c6662a72f40b8b81f891a3638a"
+    },
+    "spr-seseri-assembly-progress-1-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b04d7ea46cc2dc592804be3218bf6986ba5dc98069763db85e8e2d9fc2d0e4f1"
+    },
+    "spr-seseri-assembly-progress-2-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "755355943595594d6865d26ea997fa72f48b2e0f1b73337d49ac0462b5743869"
+    },
+    "spr-seseri-assembly-progress-3-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "370bc4569551c8be223d5c7390768ec601fb369eab10cc90583ac366fb64d982"
+    },
+    "spr-seseri-grill-raw-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "65cb3c9c8c81dd0c1b7c9d61b6cddab6e834eedcaf5268e1f83edf0432f55b99"
+    },
+    "order-icon-seseri-r1-b1.png": {
+      "width": 256,
+      "height": 256,
+      "sha256": "4033e29a668ac4e3bcd05ed79850b5dc30b47588ebcad5139665216d4622534e"
+    },
+    "spr-seseri-grill-cooking-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b9e2ee6a7d70bffb68a1b5c2afcc995576827a20f182b89359404a47c89570e1"
+    },
+    "spr-seseri-grill-proper-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "f5e83b25e843b08c9785f0e3484b838a9e0d05d1fde4bbad5a4b594d347e4d84"
+    },
+    "pr-seseri-served-1-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "28c5b72f2542d4c94efbe0e52bf694d84091f740a36416f950ce21dfb2b1ae27"
+    },
+    "pr-seseri-served-2-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "8a95fa800377c2c30f9de38abad557ed9dd46298f9c6ec4b150aa933c5cfdb9c"
+    },
+    "spr-seseri-grill-overcooked-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "cdc84c946dbd734f5f9873931a2d5a100e79ba1434c6883a03f561dd01e31044"
+    },
+    "spr-seseri-grill-burnt-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "6829bb2a1feaae7cfe9f454820cffd7a078935cb335359dfdd20b98a7a2fe76b"
+    },
+    "spr-seseri-grill-raw-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "3e268758e77891a6624b968308764458eb606027ac98a7586b54b6a825cfeff3"
+    },
+    "spr-seseri-grill-cooking-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "0b76d88b3bfd3f6ab7f844ab914ea0511fd0a22a162f6044cd4faa8b5f95f3c6"
+    },
+    "spr-seseri-grill-proper-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "f567325a3fee501db2ff3b9be77facf3d703f0f9f95db3a86954cbf4596636a8"
+    },
+    "pr-seseri-served-1-tare-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "34789991fedd1e97c67c45de3170d7dd12e1f16b1ef8e083b92f4d3f0f507820"
+    },
+    "pr-seseri-served-2-tare-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "d8563e94d0d039003d094c85f2985082bb84e5598b1ce3ceaac81ba0912e1682"
+    },
+    "spr-seseri-grill-overcooked-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "95e9dcf1bac95bcf76b9b78d52b18467dea412dba626f00c474136122dc5e15c"
+    },
+    "spr-seseri-grill-burnt-tare-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "6dec2894b6f37048600ea7758d9230e3180377086c96a34e2bbc3c4f9bc4958c"
+    },
+    "spr-bonjiri-assembly-progress-0-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b010347c378b6b8b87ad06e5eac964435ed6e6c6662a72f40b8b81f891a3638a"
+    },
+    "spr-bonjiri-assembly-progress-1-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "3a68b1b92596a54f307f8fa29e3c74e8d2bbd16859d0cb0478c5821b5f83e005"
+    },
+    "spr-bonjiri-assembly-progress-2-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b7561cda48ab7a9658d7df227b36434ea91c5c691cfe097b82e18418722de500"
+    },
+    "spr-bonjiri-grill-raw-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "5eaa33682e4ac43c7a762194639031a56b04f6024173185128f087f8be8aa796"
+    },
+    "order-icon-bonjiri-r1-b1.png": {
+      "width": 256,
+      "height": 256,
+      "sha256": "c81f5a96531cc353e0a1002dd044043fa2e20f798c83a10f520e1bfde97cc565"
+    },
+    "spr-bonjiri-grill-cooking-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "3be58199227e9f146fca9cee357d085d23f09276d01819872533fc97b1b404cf"
+    },
+    "spr-bonjiri-grill-proper-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "babf723d27eb410429902f933391816c7e455ddb1b1eaad9b95d153c5dfe29f3"
+    },
+    "pr-bonjiri-served-1-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "afe3b305273da1335e6158549c183f80ab97781a3c9670a8502366d3d0503d7a"
+    },
+    "pr-bonjiri-served-2-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "84e3e60e991d5c1d734ca4bab20e9979cd2a21c9daf0849cea4cba2abe5153e2"
+    },
+    "spr-bonjiri-grill-overcooked-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "9c1988a45fab05fd2372d42fa335ec6532854cee4350927cb1284c1d1985c58e"
+    },
+    "spr-bonjiri-grill-burnt-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "8d892cc06455cb18b1e2577b204a8b4f7b66ee93426bcecf77610bb831e37eab"
+    },
+    "spr-mune_mentai-assembly-progress-0-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b010347c378b6b8b87ad06e5eac964435ed6e6c6662a72f40b8b81f891a3638a"
+    },
+    "spr-mune_mentai-assembly-progress-1-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "2c2e30bceff20391995d44b07c47f4827bf17a474d4bfd0358eff17acf744c54"
+    },
+    "spr-mune_mentai-assembly-progress-2-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "4bd41107440ce5cd44b5ae5b8327db78d6bc4b8e85bde8c549b97c0bd5b3d5b4"
+    },
+    "spr-mune_mentai-assembly-progress-3-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "9adb52bd2b750a10196fef18bcfa5a0122665bbacffab90899408912b2de7363"
+    },
+    "spr-mune_mentai-assembly-progress-4-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "8b8144c41737401e0690562df4bf109928d48422928bd620aa2a79e646a6a3e3"
+    },
+    "spr-mune_mentai-grill-raw-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "955ce46fb525df17ecdc62e75576eb775f1bf861446acb2dabea13c2249560aa"
+    },
+    "order-icon-mune_mentai-r1-b1.png": {
+      "width": 256,
+      "height": 256,
+      "sha256": "638304a0f1798a45c9714b94dc0723f76f8831118ebe313888c76689662c0054"
+    },
+    "spr-mune_mentai-grill-cooking-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "4895261a569a7637e7b1989b51009a157d67fdbd691ef1772f2ccb2ee809175a"
+    },
+    "spr-mune_mentai-grill-proper-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "02571e5bcd8981e324ba70c26262d8a1195f316b513821c6381708ebc3c1addd"
+    },
+    "pr-mune_mentai-served-1-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "1f039dcd321283a736b38cdc6f39e8bc6432e95ae6718b181c650b5c3d1d6d26"
+    },
+    "pr-mune_mentai-served-2-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "552426b0fccdc8a44bb0dd8a30968cb36397a593cf5d37186e819e7efa1f1cb2"
+    },
+    "spr-mune_mentai-grill-overcooked-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "0a4e4fd01bc00f234053d937c195638d20cb70f13ea821a3bf7ea363eb532ec1"
+    },
+    "spr-mune_mentai-grill-burnt-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b5f01ca158d1f53ee637e04e6b02884cfb967b243a713b759e622aed2ee07b7f"
+    },
+    "spr-tori_yasai-assembly-progress-0-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "b010347c378b6b8b87ad06e5eac964435ed6e6c6662a72f40b8b81f891a3638a"
+    },
+    "spr-tori_yasai-assembly-progress-1-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "c674b6cf28dc5d0af94db9e712e21b49174508c571ddf3f06ad698d81476ccbd"
+    },
+    "spr-tori_yasai-assembly-progress-2-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "a93125cb1d5e8880fe0285e625cd63270539eca6e460fb85267bbb20756dcb56"
+    },
+    "spr-tori_yasai-assembly-progress-3-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "3c69bdbfe18a63074985eb80525314b41c8a969621676619c59ea4bd96e43bd5"
+    },
+    "spr-tori_yasai-assembly-progress-4-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "d3d0ca4f261b797a2ea509df8097e463853959995f5fe3e4cc1897a7d6498e70"
+    },
+    "spr-tori_yasai-grill-raw-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "30853d12c9cdd79ed598b8179b7fc380a8d590f662b768defc5cd3e1b140ee13"
+    },
+    "order-icon-tori_yasai-r1-b1.png": {
+      "width": 256,
+      "height": 256,
+      "sha256": "e14b0d5502bf03615d41278dcff76a898b1d304397fa005c4df63f94ae451697"
+    },
+    "spr-tori_yasai-grill-cooking-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "698677cc83065ec3a23c3a1544c67dd692fb13d4b283dea850ca793cf2163729"
+    },
+    "spr-tori_yasai-grill-proper-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "f04142fcc364e3947cd19b0e982bbedc5562d473e61322462c32d232988060b9"
+    },
+    "pr-tori_yasai-served-1-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "6fb06a7398bee49cfbad6d94d8b1c393d27a20d1ab5c383acfa9f3cf588543ea"
+    },
+    "pr-tori_yasai-served-2-r1-b1.png": {
+      "width": 1000,
+      "height": 600,
+      "sha256": "4f5fea228d35fe6dea2c8a4aeda4b76fb0e70d871cdba60f1326bc7b9ef62fea"
+    },
+    "spr-tori_yasai-grill-overcooked-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "e33eb1b390a4fad5badb12eab78dd03b2eed2ef98c6eaa8b240c8656a6d2adb0"
+    },
+    "spr-tori_yasai-grill-burnt-r1-b1.png": {
+      "width": 109,
+      "height": 494,
+      "sha256": "27faa00d211d7fb0018292ee5bdeeacda7a49303a4cc4b26dfa68ce5ca82d033"
+    },
+    "bin-pepper-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "49d61dcc9243ce5f23d21b34231db81f2d46a90308e267ceaa0bc6546f6f2eae"
+    },
+    "bin-cartilage-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "b986f8373a7ed60ca534e0fc61f02eb4969efd48ab544d6a00a71072fd317b7a"
+    },
+    "bin-breast-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "893b17b70a44f8b7fb72f659960ecf69b6178d4443259b498838d7c42900f25a"
+    },
+    "bin-gizzard-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "3bb4f0ad3ea8898998bf8d750d781d77dfd6be54728354cae241d007867630ff"
+    },
+    "bin-liver-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "d7b1acda2785d45953c62cf3ff85afa8e193d7b92dd1c895674fbd386b12a5af"
+    },
+    "bin-tender-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "5d923882f598dc09e86f9a768c844a13f2fddb58f551ed440e299ad8c1fab6bc"
+    },
+    "bin-heart-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "93e35cfbd332a2271c742dcc83e334f632f8b01e3bd8cc1087171550e917756c"
+    },
+    "bin-mince-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "bc54a6b8c875ff3ae9aca7bf20d864789b679d7b5ce32b8f5bab80f6c6441fd7"
+    },
+    "bin-wing-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "c7df288d50a65d1d2a719a1b901e36af270ec008b85cdcbe460939fb2cf47653"
+    },
+    "bin-neck-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "4d50959ba90320ae26dcfd7f18826ac94e498a08faa3456ffbacb62aa94cad10"
+    },
+    "bin-tail-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "07c5f34f1d4e2666daf61ff02255eeae19de925c2375dee5033a91518f41018e"
+    },
+    "bin-shiso-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "a51c7acd90d2948251a65854ba680685d12bdd8d159e504e1d6ed6f551543c86"
+    },
+    "bin-onion-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "ed94188b03ae4a650eaaf52f6acd287a928b642bf10b9b81c17151c1a4ccc55c"
+    },
+    "bin-onion-slim-r1-b1.png": {
+      "width": 100,
+      "height": 200,
+      "sha256": "99d97daa8ae063c68133c8048933819798b45411b58e74a2d8826d8d66c2cf8f"
+    },
+    "bin-eggplant-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "96a3284f3fc0cdaaf90c6d1270afdd9712ebd431bf53a69fd306d129b423957d"
+    },
+    "bin-eggplant-slim-r1-b1.png": {
+      "width": 100,
+      "height": 200,
+      "sha256": "f0513d4bc16cdd6f83f02b858422f7393c1e514109795cffc32e352bf7ceaf5f"
+    },
+    "bin-okra-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "6c39cc9873771f18ad81c819fd0c73068ef82786fd0140733970bb52ad9d8c8e"
+    },
+    "bin-okra-slim-r1-b1.png": {
+      "width": 100,
+      "height": 200,
+      "sha256": "6f82b1647785c094eb50af65a44150d1fbbb568b9e46e59d9823a61a7851484a"
+    },
+    "bin-tomato-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "af18b8e52c60f7df59dd603af2284e6f75faed10605bba3f0442657f1e8d1dd3"
+    },
+    "bin-tomato-slim-r1-b1.png": {
+      "width": 100,
+      "height": 200,
+      "sha256": "f31eae28d7100938592bab4cdd6991c0364bfbeca945c72edd9da6d84e16c842"
+    },
+    "bin-chicken-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "979c4dcf270553bdc0494beae222119916fb3f42a87030d3b100596983657941"
+    },
+    "bin-chicken-slim-r1-b1.png": {
+      "width": 100,
+      "height": 200,
+      "sha256": "3cc5589f16f59b1021ce544eedfd9777801924626be345f9737b919c4c3efc73"
+    },
+    "bin-leek-r1-b1.png": {
+      "width": 240,
+      "height": 158,
+      "sha256": "8605081d6c4e1e32d20f980b8a45157b42bbc3a9284dc25bfc1c51ec7aa799bf"
+    }
+  }
+}

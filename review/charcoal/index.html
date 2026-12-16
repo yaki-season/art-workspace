@@ -1,0 +1,57 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>야키 시즌 · 꼬치 그림첩</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#151311;color:#ffeacf;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;word-break:keep-all}
+main{max-width:1430px;margin:auto;padding:26px 4vw 28px}h1,h2,p{margin:0}h1{font:700 31px/1.4 "AppleMyungjo",serif;letter-spacing:.02em}small{color:#e6b078;font-size:11px;letter-spacing:.15em;font-weight:650}
+header,nav,footer,.title,#phases,.summary{display:flex;align-items:center;flex-wrap:wrap;gap:9px;justify-content:space-between}
+button,a{font:inherit;color:inherit;cursor:pointer;text-decoration:none}button{background:none;border:0}button:focus-visible,a:focus-visible{outline:2px solid #fec983}nav{padding:12px 0;border-top:1px solid #594636;border-bottom:1px solid #594636;margin:18px 0 14px}nav button,header a,.try,#close,.param{border-radius:5px;border:1px solid #604530;background:#2a211c;padding:7px 14px}
+nav button[aria-pressed=true],nav button:hover,.try,header a:hover{background:#f3cc8e;color:#301b0b;border-color:#f3cc8e}
+#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:12px}
+.entry{display:block;text-align:left;position:relative;overflow:hidden;min-width:0;border:1px solid #4b3728;background:radial-gradient(ellipse at 45% 48%,#39291f,#241c17 88%);border-radius:7px;padding:12px 16px 11px}
+.entry:hover{border-color:#eeab5d;background:#3b2a20}.title{gap:4px}.title strong{font-size:16px;font-weight:680}.title span,.info,.summary,.subtitle{font-size:13px;color:#cbb499}.title span{font-variant-numeric:tabular-nums}.info{display:flex;justify-content:space-between;gap:4px}
+.food{display:flex;align-items:center;justify-content:center;position:relative;height:clamp(66px,5.7vw,96px)}
+.food img{position:absolute;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 4px 3px #100905a6)}
+img{image-rendering:pixelated;pointer-events:none}.mark{color:#ebbc7f}footer{padding-top:15px;color:#bfaa94;font-size:13px}dialog{padding:22px;background:#211b17;border:1px solid #926d49;color:#ffeacf;border-radius:10px;width:min(650px,96vw);max-height:95vh}dialog::backdrop{background:#070503cd}
+.recipe,.detail{display:flex;align-items:center;justify-content:center;gap:10px;padding:12px 0;margin:10px auto}
+.recipe{border-top:1px solid #5b4332;border-bottom:1px solid #5b4332}.recipe div{text-align:center;font-size:13px;color:#d7baa1;flex:1;min-width:0}.recipe img{width:100%;height:75px;object-fit:contain;display:block;margin:0 auto 5px}
+ul{list-style:none;padding:0;margin:0}li{display:grid;grid-template-columns:60px auto;align-items:center;color:#d5b79c;font-size:13px}
+li div.food{height:clamp(50px,9vh,96px)}.serving{width:58%;aspect-ratio:3/1;display:flex;justify-content:center;align-items:center;position:relative;overflow:hidden}
+.serving img{width:160%;position:absolute;left:-19%;top:50%;transform:translateY(-56%)}.detail{justify-content:space-between;margin:8px auto 0;border-top:1px solid #604631;padding-bottom:0}
+@media(max-width:760px){main{padding:16px}h1{font-size:25px}nav{gap:8px}nav button{font-size:13px;padding:6px 9px}#phases{gap:5px}#grid{grid-template-columns:repeat(auto-fit,minmax(min(258px,100%),1fr))}dialog{padding:15px}.recipe{gap:4px}.recipe img{height:55px}li{grid-template-columns:43px auto}.food{height:74px}header a{font-size:13px;padding:7px}}
+</style></head>
+<body><main><header><div><small>YAKI SEASON　/　야키토리</small><h1>오늘의 꼬치 열두 가지</h1></div><a href="http://127.0.0.1:8911/charcoal.html?dish=tori_yasai">게임에서 조리하기 ↗</a></header>
+<nav aria-label="익힘 정도"><div id="phases"></div><p class="subtitle">꼬치를 누르면 재료와 익힘, 완성 접시를 한눈에 볼 수 있습니다.</p></nav>
+<div id="grid"></div><footer><span>새 꼬치는 여덟 번째 영업부터 하나씩 배웁니다.</span><span>조리대 · 109 × 494 px</span></footer></main>
+<dialog id="sample" aria-labelledby="name"><header><h2 id="name"></h2><button id="close" aria-label="닫기">닫기</button></header>
+<div id="recipe" class="recipe"></div><ul id="list"></ul><div class="detail"><div class="serving" id="plate"></div><a class="try" id="play">직접 굽기 ↗</a></div></dialog>
+<script>
+const dishes=[{"id":"shishito","name":"시시토 닭다리살","day":8,"price":4,"recipe":["chicken","pepper","chicken","pepper","chicken"],"seasoning":"tare","action":"thread","finish":null,"base":null,"labels":["닭다리살","시시토","닭다리살","시시토","닭다리살"],"thresholds":{"under":0,"perfect":8,"over":16,"burnt":21},"flavor":"타레"},{"id":"yagen","name":"야겐 난코츠","day":10,"price":4,"recipe":["cartilage","breast","cartilage","breast","cartilage"],"seasoning":"salt","action":"thread","finish":null,"base":null,"labels":["가슴 연골","가슴살","가슴 연골","가슴살","가슴 연골"],"thresholds":{"under":0,"perfect":8,"over":16,"burnt":21},"flavor":"소금"},{"id":"sunagimo","name":"스나기모","day":12,"price":4,"recipe":["gizzard","gizzard","gizzard","gizzard"],"seasoning":"tare","action":"thread","finish":null,"base":null,"labels":["닭근위","닭근위","닭근위","닭근위"],"thresholds":{"under":0,"perfect":7,"over":12,"burnt":16},"flavor":"타레"},{"id":"reba_negi","name":"레바 네기","day":14,"price":5,"recipe":["liver","leek","liver","leek","liver"],"seasoning":"salt","action":"thread","finish":null,"base":null,"labels":["닭간","대파","닭간","대파","닭간"],"thresholds":{"under":0,"perfect":7,"over":12,"burnt":16},"flavor":"소금"},{"id":"sasami_wasabi","name":"사사미 와사비","day":15,"price":5,"recipe":["tender","tender","tender","tender"],"seasoning":"salt","action":"thread","finish":"와사비","base":null,"labels":["안심","안심","안심","안심"],"thresholds":{"under":0,"perfect":8,"over":16,"burnt":21},"flavor":"소금"},{"id":"hatsu","name":"하츠 시치미","day":17,"price":6,"recipe":["heart","heart","heart","heart"],"seasoning":"tare","action":"thread","finish":"시치미","base":null,"labels":["닭염통","닭염통","닭염통","닭염통"],"thresholds":{"under":0,"perfect":7,"over":12,"burnt":16},"flavor":"타레"},{"id":"tsukune","name":"연골 츠쿠네","day":19,"price":6,"recipe":["mince"],"seasoning":"both","action":"shape","finish":null,"base":null,"labels":["완자 반죽"],"thresholds":{"under":0,"perfect":12,"over":19,"burnt":24},"flavor":"소금 또는 타레"},{"id":"tebasaki_garlic","name":"마늘 데바사키","day":21,"price":6,"recipe":["wing"],"seasoning":"salt","action":"orient","finish":"흑후추","base":"마늘소금","labels":["통날개"],"thresholds":{"under":0,"perfect":12,"over":19,"burnt":24},"flavor":"마늘소금"},{"id":"seseri","name":"세세리","day":22,"price":7,"recipe":["neck","neck","neck","neck"],"seasoning":"both","action":"thread","finish":null,"base":null,"labels":["목살","목살","목살","목살"],"thresholds":{"under":0,"perfect":4,"over":7,"burnt":10},"flavor":"소금 또는 타레"},{"id":"bonjiri","name":"본지리","day":24,"price":7,"recipe":["tail","tail","tail"],"seasoning":"salt","action":"thread","finish":null,"base":null,"labels":["꼬리살","꼬리살","꼬리살"],"thresholds":{"under":0,"perfect":10,"over":14,"burnt":18},"flavor":"소금"},{"id":"mune_mentai","name":"명란 시소 가슴살말이","day":26,"price":7,"recipe":["shiso","shiso","shiso","shiso","shiso"],"seasoning":"salt","action":"wrap","finish":"명란","base":"매실 밑간","labels":["시소말이","시소말이","시소말이","시소말이","시소말이"],"thresholds":{"under":0,"perfect":8,"over":16,"burnt":21},"flavor":"매실 밑간"},{"id":"tori_yasai","name":"닭과 채소 폰즈구이","day":28,"price":7,"recipe":["onion","eggplant","chicken","okra","tomato"],"seasoning":"salt","action":"thread","finish":"유자후추","base":"소금폰즈","labels":["작은 양파","가지","닭다리살","오크라","방울토마토"],"thresholds":{"under":0,"perfect":8,"over":16,"burnt":21},"flavor":"소금폰즈"}], $=k=>document.getElementById(k)
+const phases={raw:'생꼬치',cooking:'익는 중',proper:'노릇',overcooked:'너무 익음',burnt:'탔을 때'}
+const path=name=>'sprites/'+name+'-r1-b1.png'
+const kebab=(item,phase)=>path('spr-'+item.id+'-grill-'+phase+(item.seasoning==='tare'&&phase!=='raw'?'-tare':''))
+const food=(item,phase)=>'<div class="food"><img alt="'+item.name+' '+phases[phase]+'" src="'+kebab(item,phase)+'"></div>'
+function size(){for(const elem of document.querySelectorAll('.food')){const w=Math.min(elem.clientWidth,elem.clientHeight*494/109);if(w)elem.firstChild.style.cssText='width:'+w*109/494+'px;height:'+w+'px;transform:rotate(90deg)'}}
+function show(item){
+ $('name').innerText=item.name
+ $('recipe').innerHTML=[...new Set(item.recipe)].map(c=>'<div><img alt="" src="'+path('bin-'+c)+'">'+item.labels[item.recipe.indexOf(c)]+'</div>').join('')
+ $('list').innerHTML=Object.keys(phases).map(k=>'<li>'+phases[k]+food(item,k)+'</li>').join('')
+ $('plate').innerHTML='<img alt="완성 접시" src="'+path('pr-'+item.id+'-served-1'+(item.seasoning==='tare'?'-tare':''))+'">'
+ $('play').href='http://127.0.0.1:8911/charcoal.html?dish='+item.id
+ $('sample').showModal();size()
+}
+function choose(stage){
+ for(const b of $('phases').children)b.setAttribute('aria-pressed',b.dataset.id===stage)
+ $('grid').replaceChildren()
+ for(const item of dishes){
+ const node=document.createElement('button');node.className='entry'
+ node.innerHTML='<div class="title"><strong>'+item.name+'</strong><span>'+item.day+'회차</span></div>'+food(item,stage)+'<div class="info"><span>'+item.flavor+(item.finish?' · '+item.finish:'')+'</span><span class="mark">자세히 ↗</span></div>'
+ node.onclick=()=>show(item);$('grid').append(node)
+ }
+ size()
+}
+$('close').onclick=()=>$('sample').close()
+$('sample').onclick=e=>{if(e.target===$('sample')&&!e.target.contains(document.elementFromPoint(e.clientX,e.clientY)?.parentNode))$('sample').close()}
+for(const [k,v] of Object.entries(phases)){const b=document.createElement('button');b.textContent=v;b.dataset.id=k;b.onclick=()=>choose(k);$('phases').append(b)}
+window.addEventListener('resize',size)
+choose('proper')
+</script></body></html>

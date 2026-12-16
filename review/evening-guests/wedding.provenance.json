@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-15",
+  "purpose": "하야토와 아카네가 결혼식 뒤 단골 가게에 나란히 앉은 밤의 후일담",
+  "status": "검수 중",
+  "file": "wedding.png",
+  "source": "exec-fb4bb1c2-66b7-438e-96fb-5b211e6820b3.png",
+  "tool": "image_gen",
+  "transparent_background": false,
+  "width": 1536,
+  "height": 1024,
+  "sha256": "a0746ba052e31ee35071ecda6734ab41e94c3f46a912118bdb800f757143b939",
+  "references": [
+    {
+      "file": "regulars-a.png",
+      "key": "hayato",
+      "row": 2,
+      "column": 2,
+      "sha256": "55925b23e2d77129cc52e375666796463ca0d0056fcc4038933a4a585e7c704b"
+    },
+    {
+      "file": "regulars-b.png",
+      "key": "akane",
+      "row": 1,
+      "column": 1,
+      "sha256": "2ce85cda33ca8250e1d61adf64d83e357d5a4945608d75329e95405ec43b4819"
+    }
+  ],
+  "prompt": "Create ONE finished horizontal 3:2 (1536 × 1024) full-bleed pixel art illustration for a heartfelt epilogue in our original Japanese yakitori-shop game. Opaque, beautifully composed narrative scene. The two reference images are our own CHARACTER AND PIXEL STYLE references ONLY, no grid. The illustration must depict EXACTLY these two specific adults and absolutely no one else.\n\nIdentity references:\n- HAYATO is ONLY the BOTTOM MIDDLE (row 2, column 2, orange jacket) of reference 1. Keep his warm deeply suntanned copper-brown skin, athletic shoulders, close dark undercut and dark roots with a burst of short spiky bleached pale blond hair, heavy expressive black brows, small gold hoop earrings, little tan plaster on the bridge of his nose and infectious broad toothy smile. Male, 26. Dress him for his wedding in a tailored dark midnight-blue suit, crisp white shirt, small warm rust bow tie, and tiny cream floral boutonniere. No work jacket or strap today.\n- AKANE is ONLY the TOP LEFT (row 1, column 1, tailor with tape measure) of reference 2. Keep her light peach complexion, slim angular oval face, distinctive brown almond eyes and brows, neat chin-length straight copper auburn bob with the same uneven side-swept fringe and EXACTLY TWO short parallel gold bobby pins at her left temple, clearly visible from the viewer. Woman, 29. She wears an understated white wedding dress with delicate hand-sewn lace and little puff sleeves and a short gauzy white bridal veil pinned behind her bob, never obscuring her face or her golden hairpins. No tape measure.\n\nStory: Just after their modest wedding, they've come back to the little wooden yakitori bar where they first met on a rainy evening. Akane sits on the RIGHT and turns slightly left to look straight into Hayato's eyes. Hayato sits on the LEFT and turns right, grinning back at her. They lean naturally towards each other, shoulders brushing. Both are smiling warmly with eyes OPEN making mutual eye contact, candid, intimate, a moment of quiet laughter. Beautiful expressive 3/4 view faces, no one looking at camera. Eye-level view of the two from the bartender's side across the counter, from waist up, filling the center of the composition. Let their forearms rest comfortably on the polished wood. Their left hands rest naturally near each other on the countertop showing simple, thin matching gold bands on their left ring fingers. Clear believable hand anatomy and wrist placement. In the warm near foreground, the lovingly worn honey-colored counter spans the frame horizontally, with one tiny crescent-shaped nick scratched into the grain by Akane's hand, like a shallow curved dent, no graphic icon. A small hand-tied posy of white and pale yellow daisies with a sprig of baby's breath and a muted teal ribbon lies on the counter off to one side. A small dark ceramic plate with a pair of grilled chicken-and-leek skewers to one side grounds the location. Leave faces and hands clearly visible.\n\nSet at night in an intimate timeworn Japanese street tavern with beautiful dark wood beams, gentle golden pool of light from a plain, unlettered red paper lantern at the edge, and a glimpse through a timber window of a quiet midnight blue alley with reflected little lights after rain. Keep the background calmer and darker than the couple. Visually match the supplied art: sumptuous hand-crafted 1990s console adventure-game pixel artwork, sharp ordered clusters of actually visible square pixels, carefully stepped contours in dark plum and umber, beautiful controlled dithering, expressive adult manga faces, rich warm amber highlights and deep blue-violet shadows. Full 2D pixel art throughout including the setting, no photographic rendering, no smooth airbrush, no 3D. The artwork fills the entire canvas with NO text, no Japanese letters, no numbers, no logos, no signatures, no subtitles, no UI, no borders, no montage, no frames, no other people or silhouettes."
+}
